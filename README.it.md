@@ -137,7 +137,7 @@ Dei file `/llms-full.txt` trovati nell'intera misurazione mensile `monat-2026-12
 - `/agents.md` — Shopify (platform default) and the AGENTS.md convention from code repositories. Come un sito si descrive agli agenti IA. Richiesta nella misurazione mensile a partire dalla rilevazione di gennaio 2027.
 - `/.well-known/ard.json` — ARD specification v0.91 (ards-project) — successor path of /.well-known/ai-catalog.json. Contenuti e servizi di un dominio per agenti IA (ARD)
 
-_Le route osservate non vengono richieste nella misurazione mensile. Le nostre rilevazioni esplorative (vedi sotto) e una sonda mensile su 1.000 fonti del panel le richiedono, senza contarne nulla per questa pagina. Ogni voce ha il suo criterio di promozione nel lab._
+_Le route osservate non vengono richieste nella misurazione mensile, salvo che la voce indichi la rilevazione da cui lo sono. Le nostre rilevazioni esplorative (vedi sotto) e una sonda mensile su 1.000 fonti del panel le richiedono, senza contarne nulla per questa pagina. Ogni voce ha il suo criterio di promozione nel lab._
 
 ### Richieste solo dalle rilevazioni esplorative (29)
 

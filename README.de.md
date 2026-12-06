@@ -140,7 +140,7 @@ Von den im ganzen Monatslauf `monat-2026-12-block-a` (Panel und Block) gefundene
 - `/agents.md` — Shopify (platform default) and the AGENTS.md convention from code repositories. Wie eine Seite sich gegenüber KI-Agenten beschreibt. Ab dem Lauf Januar 2027 im Monatslauf abgefragt.
 - `/.well-known/ard.json` — ARD specification v0.91 (ards-project) — successor path of /.well-known/ai-catalog.json. Inhalte und Dienste einer Domain für KI-Agenten (ARD)
 
-_Beobachtete Routen werden im Monatslauf nicht abgefragt. Unsere Entdeckungsläufe (siehe unten) und eine monatliche Feldprobe auf 1.000 Quellen des Panels fragen sie ab und zählen daraus nichts für diese Seite. Jeder Eintrag trägt im Lab sein Beförderungs-Kriterium._
+_Beobachtete Routen werden im Monatslauf nicht abgefragt, außer ihr Eintrag nennt den Lauf, ab dem sie es werden. Unsere Entdeckungsläufe (siehe unten) und eine monatliche Feldprobe auf 1.000 Quellen des Panels fragen sie ab und zählen daraus nichts für diese Seite. Jeder Eintrag trägt im Lab sein Beförderungs-Kriterium._
 
 ### Nur von den Entdeckungsläufen abgefragt (29)
 

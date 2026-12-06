@@ -27,7 +27,9 @@ content and no personal data** — only counts and shares per route.
   `Crawl-delay` in your `robots.txt` asks for** — backoff on 429/503, and we stop
   after six rejections. Your site sees a few dozen requests per measurement run — one per
   measured route from the table in the [README](README.md). The observed routes listed
-  below that table are not requested in the monthly run; a monthly field probe asks
+  below that table are not requested in the monthly run, unless their entry
+  names the run from which they are (at present `/agents.md`, from the January
+  2027 run); a monthly field probe asks
   1,000 of the panel sources for them, and the discovery runs (next point) ask for them
   too — never counted, never published. Beyond those routes we request exactly two
   things, once each:

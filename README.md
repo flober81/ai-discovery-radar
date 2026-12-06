@@ -136,7 +136,7 @@ Of the `/llms-full.txt` files found in the whole monthly run `monat-2026-12-bloc
 - `/agents.md` — Shopify (platform default) and the AGENTS.md convention from code repositories. How a site describes itself to AI agents. Requested in the monthly run from the January 2027 run on.
 - `/.well-known/ard.json` — ARD specification v0.91 (ards-project) — successor path of /.well-known/ai-catalog.json. Content and services a domain offers AI agents (ARD)
 
-_Observed routes are not requested in the monthly run. Our discovery runs (see below) and a monthly field probe on 1,000 of the panel sources request them, and count nothing from them for this page. Each entry names its promotion criterion in the lab._
+_Observed routes are not requested in the monthly run, unless their entry names the run from which they are. Our discovery runs (see below) and a monthly field probe on 1,000 of the panel sources request them, and count nothing from them for this page. Each entry names its promotion criterion in the lab._
 
 ### Requested only by discovery runs (29)
 
