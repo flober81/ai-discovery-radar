@@ -54,7 +54,8 @@ finding, and it can only be reported if it was asked for.
 
 Routes that are watched but not yet measured appear as *under observation* in
 each release and carry no numbers. They are **not requested in the monthly
-run**; a monthly field probe on 1,000 panel sources and the discovery runs
+run**, unless their entry names the run from which they are (at present
+`/agents.md`, from the January 2027 run); a monthly field probe on 1,000 panel sources and the discovery runs
 request them, and nothing from those requests is counted or published. The
 discovery runs visit domains outside the frame and additionally request a short
 list of routes named in the README ("Requested only by discovery runs"). A
