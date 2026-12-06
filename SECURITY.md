@@ -94,7 +94,8 @@ nur Anzahlen und Anteile je Route.
   `Crawl-delay` in Ihrer `robots.txt` es wünscht** — Backoff bei 429/503, Abbruch nach sechs
   Abweisungen. Ihre Seite sieht wenige Dutzend Anfragen pro Messlauf — je eine je gemessene
   Route aus der Tabelle in der [README](README.de.md). Die beobachteten Routen unter dieser
-  Tabelle werden im Monatslauf nicht abgefragt; eine monatliche Feldprobe fragt 1.000
+  Tabelle werden im Monatslauf nicht abgefragt, außer ihr Eintrag nennt den Lauf, ab dem
+  sie es werden (derzeit `/agents.md`, ab dem Lauf Januar 2027); eine monatliche Feldprobe fragt 1.000
   Quellen des Panels danach, und die Entdeckungsläufe (nächster Punkt) fragen ebenfalls
   danach — nie gezählt, nie veröffentlicht. Über diese Routen hinaus rufen wir genau zwei
   Dinge ab, je einmal:
@@ -161,7 +162,9 @@ solo conteggi e quote per route.
   interruzione dopo sei rifiuti. Il vostro sito riceve poche decine di richieste per
   misurazione — una per ogni route misurata della tabella nella [README](README.it.md).
   Le route osservate elencate sotto quella tabella non vengono richieste nella
-  misurazione mensile; una sonda mensile le richiede a 1.000 fonti del panel, e anche le
+  misurazione mensile, salvo che la voce indichi la rilevazione da cui lo sono
+  (attualmente `/agents.md`, dalla rilevazione di gennaio 2027); una sonda mensile le
+  richiede a 1.000 fonti del panel, e anche le
   rilevazioni esplorative (punto seguente) le richiedono — mai conteggiate, mai
   pubblicate. Oltre a queste route richiediamo esattamente due cose, una volta ciascuna:
   - **La vostra home page** — perché un sito può annunciare lì il proprio catalogo per agenti
