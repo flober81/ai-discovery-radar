@@ -134,7 +134,7 @@ Dei file `/llms-full.txt` trovati nell'intera misurazione mensile `monat-2026-12
 - `Link rel=client-ranges (HTTP Link header)` — Individual draft (Google/Ericsson authors). Un'intestazione che indica ai client gli intervalli IP dichiarati
 - `Agentmap (robots.txt directive; target URL free)` — AI Catalog Working Group (Linux Foundation) — Agentic Resource Discovery spec. Una riga di robots.txt che indica alle macchine il catalogo di risorse IA di un sito
 - `Archive-Embargo / Embargo-Allow (robots.txt directives, no path)` — Individual draft (M. Nottingham, M. Thomson — HTTP WG environment). Righe di robots.txt che regolano da quando le copie archiviate di un sito possono essere pubblicate
-- `/agents.md` — Shopify (platform default) and the AGENTS.md convention from code repositories. Come un sito si descrive agli agenti IA
+- `/agents.md` — Shopify (platform default) and the AGENTS.md convention from code repositories. Come un sito si descrive agli agenti IA. Richiesta nella misurazione mensile a partire dalla rilevazione di gennaio 2027.
 - `/.well-known/ard.json` — ARD specification v0.91 (ards-project) — successor path of /.well-known/ai-catalog.json. Contenuti e servizi di un dominio per agenti IA (ARD)
 
 _Le route osservate non vengono richieste nella misurazione mensile. Le nostre rilevazioni esplorative (vedi sotto) e una sonda mensile su 1.000 fonti del panel le richiedono, senza contarne nulla per questa pagina. Ogni voce ha il suo criterio di promozione nel lab._

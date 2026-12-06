@@ -137,7 +137,7 @@ Von den im ganzen Monatslauf `monat-2026-12-block-a` (Panel und Block) gefundene
 - `Link rel=client-ranges (HTTP Link header)` — Individual draft (Google/Ericsson authors). Kopfzeile, die Clients auf deklarierte IP-Bereiche verweist
 - `Agentmap (robots.txt directive; target URL free)` — AI Catalog Working Group (Linux Foundation) — Agentic Resource Discovery spec. Eine robots.txt-Zeile, die Maschinen zum KI-Ressourcenkatalog einer Site fuehrt
 - `Archive-Embargo / Embargo-Allow (robots.txt directives, no path)` — Individual draft (M. Nottingham, M. Thomson — HTTP WG environment). robots.txt-Zeilen, die steuern, ab wann archivierte Kopien einer Site veroeffentlicht werden duerfen
-- `/agents.md` — Shopify (platform default) and the AGENTS.md convention from code repositories. Wie eine Seite sich gegenüber KI-Agenten beschreibt
+- `/agents.md` — Shopify (platform default) and the AGENTS.md convention from code repositories. Wie eine Seite sich gegenüber KI-Agenten beschreibt. Ab dem Lauf Januar 2027 im Monatslauf abgefragt.
 - `/.well-known/ard.json` — ARD specification v0.91 (ards-project) — successor path of /.well-known/ai-catalog.json. Inhalte und Dienste einer Domain für KI-Agenten (ARD)
 
 _Beobachtete Routen werden im Monatslauf nicht abgefragt. Unsere Entdeckungsläufe (siehe unten) und eine monatliche Feldprobe auf 1.000 Quellen des Panels fragen sie ab und zählen daraus nichts für diese Seite. Jeder Eintrag trägt im Lab sein Beförderungs-Kriterium._
