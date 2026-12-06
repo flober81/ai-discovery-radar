@@ -1,0 +1,2166 @@
+{
+ "run": "panel-2026-12",
+ "ruleset": "0.5.0",
+ "measurement_window": {
+  "started": "2026-12-01T00:40:26.736Z",
+  "completed": "2026-12-05T14:47:30.106Z",
+  "ticks": 111,
+  "hosts_measured": 16650,
+  "cadence": "hourly ticks, ~2 requests/s in total",
+  "status": "final"
+ },
+ "subset_of": "monat-2026-12-block-a",
+ "subset": {
+  "list": "seeds/rahmen-2026-q3/panel-10000.txt",
+  "list_sha256": "4ffbccb75c7e0057b2dc03dfbe3ab61554368ee2757e6ce2d5eb25da699b6c1c",
+  "kept": 10000,
+  "of": 16650
+ },
+ "reachable_hosts": 8550,
+ "registrable_orgs": 8550,
+ "sample_frame": {
+  "tranco_list_id": "645KX",
+  "tranco_date": "2026-08-11",
+  "crux_month": "202607"
+ },
+ "strata": {
+  "dach": {
+   "frame_sources": 8000,
+   "sources_in_run": 2667,
+   "reachable_hosts": 2559
+  },
+  "italien": {
+   "frame_sources": 3000,
+   "sources_in_run": 1000,
+   "reachable_hosts": 922
+  },
+  "global-spitze": {
+   "frame_sources": 5000,
+   "sources_in_run": 1667,
+   "reachable_hosts": 1505
+  },
+  "global-breite": {
+   "frame_sources": 10000,
+   "sources_in_run": 3333,
+   "reachable_hosts": 2513
+  },
+  "long-tail": {
+   "frame_sources": 4000,
+   "sources_in_run": 1333,
+   "reachable_hosts": 1051
+  }
+ },
+ "license": "CC-BY-4.0 (see LICENSE-DATA)",
+ "method": "see RULESET.md for the full measurement ruleset, including this ruleset version",
+ "routes": [
+  {
+   "route": "/robots.txt",
+   "tier": 1,
+   "purpose": "Which parts of a site automated clients may enter",
+   "publisher": "IETF",
+   "n": 7565,
+   "count": 6435,
+   "adoption_share": 0.8506,
+   "ci_low": 0.842,
+   "ci_high": 0.858,
+   "states": {
+    "present": 6435,
+    "alias": 0,
+    "soft404": 451,
+    "absent": 679,
+    "blocked": 970,
+    "disallowed": 0,
+    "unreachable": 15
+   },
+   "strata": {
+    "dach": {
+     "n": 2379,
+     "count": 2141,
+     "adoption_share": 0.9,
+     "ci_low": 0.8872,
+     "ci_high": 0.9114
+    },
+    "italien": {
+     "n": 809,
+     "count": 711,
+     "adoption_share": 0.8789,
+     "ci_low": 0.8545,
+     "ci_high": 0.8996
+    },
+    "global-spitze": {
+     "n": 1250,
+     "count": 1083,
+     "adoption_share": 0.8664,
+     "ci_low": 0.8464,
+     "ci_high": 0.8842
+    },
+    "global-breite": {
+     "n": 2200,
+     "count": 1744,
+     "adoption_share": 0.7927,
+     "ci_low": 0.7752,
+     "ci_high": 0.8092
+    },
+    "long-tail": {
+     "n": 927,
+     "count": 756,
+     "adoption_share": 0.8155,
+     "ci_low": 0.7892,
+     "ci_high": 0.8392
+    }
+   }
+  },
+  {
+   "route": "/sitemap.xml",
+   "tier": 1,
+   "purpose": "An index of every address a website offers",
+   "publisher": "sitemaps.org",
+   "n": 6822,
+   "count": 3699,
+   "adoption_share": 0.5422,
+   "ci_low": 0.53,
+   "ci_high": 0.554,
+   "states": {
+    "present": 3699,
+    "alias": 0,
+    "soft404": 716,
+    "absent": 2407,
+    "blocked": 1395,
+    "disallowed": 247,
+    "unreachable": 29
+   },
+   "strata": {
+    "dach": {
+     "n": 2147,
+     "count": 1188,
+     "adoption_share": 0.5533,
+     "ci_low": 0.5322,
+     "ci_high": 0.5743
+    },
+    "italien": {
+     "n": 746,
+     "count": 397,
+     "adoption_share": 0.5322,
+     "ci_low": 0.4962,
+     "ci_high": 0.5678
+    },
+    "global-spitze": {
+     "n": 1123,
+     "count": 587,
+     "adoption_share": 0.5227,
+     "ci_low": 0.4934,
+     "ci_high": 0.5518
+    },
+    "global-breite": {
+     "n": 1987,
+     "count": 1061,
+     "adoption_share": 0.534,
+     "ci_low": 0.5119,
+     "ci_high": 0.5559
+    },
+    "long-tail": {
+     "n": 819,
+     "count": 466,
+     "adoption_share": 0.569,
+     "ci_low": 0.5348,
+     "ci_high": 0.6026
+    }
+   }
+  },
+  {
+   "route": "/llms.txt",
+   "tier": 3,
+   "purpose": "A table of contents for language models",
+   "publisher": "Answer.AI",
+   "n": 6787,
+   "count": 1061,
+   "adoption_share": 0.1563,
+   "ci_low": 0.148,
+   "ci_high": 0.165,
+   "states": {
+    "present": 1061,
+    "alias": 0,
+    "soft404": 941,
+    "absent": 4785,
+    "blocked": 1423,
+    "disallowed": 250,
+    "unreachable": 32
+   },
+   "strata": {
+    "dach": {
+     "n": 2145,
+     "count": 312,
+     "adoption_share": 0.1455,
+     "ci_low": 0.1311,
+     "ci_high": 0.1611
+    },
+    "italien": {
+     "n": 741,
+     "count": 128,
+     "adoption_share": 0.1727,
+     "ci_low": 0.1472,
+     "ci_high": 0.2017
+    },
+    "global-spitze": {
+     "n": 1123,
+     "count": 159,
+     "adoption_share": 0.1416,
+     "ci_low": 0.1224,
+     "ci_high": 0.1632
+    },
+    "global-breite": {
+     "n": 1963,
+     "count": 304,
+     "adoption_share": 0.1549,
+     "ci_low": 0.1395,
+     "ci_high": 0.1716
+    },
+    "long-tail": {
+     "n": 815,
+     "count": 158,
+     "adoption_share": 0.1939,
+     "ci_low": 0.1681,
+     "ci_high": 0.2225
+    }
+   }
+  },
+  {
+   "route": "/.well-known/security.txt",
+   "tier": 1,
+   "purpose": "Where to report a security vulnerability",
+   "publisher": "IETF",
+   "n": 6699,
+   "count": 603,
+   "adoption_share": 0.09,
+   "ci_low": 0.083,
+   "ci_high": 0.097,
+   "states": {
+    "present": 603,
+    "alias": 0,
+    "soft404": 859,
+    "absent": 5237,
+    "blocked": 1469,
+    "disallowed": 295,
+    "unreachable": 29
+   },
+   "strata": {
+    "dach": {
+     "n": 2113,
+     "count": 286,
+     "adoption_share": 0.1354,
+     "ci_low": 0.1214,
+     "ci_high": 0.1507
+    },
+    "italien": {
+     "n": 708,
+     "count": 44,
+     "adoption_share": 0.0621,
+     "ci_low": 0.0466,
+     "ci_high": 0.0825
+    },
+    "global-spitze": {
+     "n": 1113,
+     "count": 94,
+     "adoption_share": 0.0845,
+     "ci_low": 0.0695,
+     "ci_high": 0.1023
+    },
+    "global-breite": {
+     "n": 1949,
+     "count": 144,
+     "adoption_share": 0.0739,
+     "ci_low": 0.063,
+     "ci_high": 0.0864
+    },
+    "long-tail": {
+     "n": 816,
+     "count": 35,
+     "adoption_share": 0.0429,
+     "ci_low": 0.031,
+     "ci_high": 0.0591
+    }
+   }
+  },
+  {
+   "route": "/.well-known/oauth-authorization-server",
+   "tier": 1,
+   "purpose": "How the service that grants access rights works",
+   "publisher": "IETF",
+   "n": 6594,
+   "count": 376,
+   "adoption_share": 0.057,
+   "ci_low": 0.052,
+   "ci_high": 0.063,
+   "states": {
+    "present": 376,
+    "alias": 0,
+    "soft404": 971,
+    "absent": 5247,
+    "blocked": 1571,
+    "disallowed": 292,
+    "unreachable": 35
+   },
+   "strata": {
+    "dach": {
+     "n": 2075,
+     "count": 121,
+     "adoption_share": 0.0583,
+     "ci_low": 0.049,
+     "ci_high": 0.0693
+    },
+    "italien": {
+     "n": 699,
+     "count": 50,
+     "adoption_share": 0.0715,
+     "ci_low": 0.0546,
+     "ci_high": 0.0931
+    },
+    "global-spitze": {
+     "n": 1098,
+     "count": 36,
+     "adoption_share": 0.0328,
+     "ci_low": 0.0237,
+     "ci_high": 0.0451
+    },
+    "global-breite": {
+     "n": 1914,
+     "count": 75,
+     "adoption_share": 0.0392,
+     "ci_low": 0.0313,
+     "ci_high": 0.0489
+    },
+    "long-tail": {
+     "n": 808,
+     "count": 94,
+     "adoption_share": 0.1163,
+     "ci_low": 0.096,
+     "ci_high": 0.1403
+    }
+   }
+  },
+  {
+   "route": "/.well-known/oauth-protected-resource",
+   "tier": 1,
+   "purpose": "Where a client obtains authorization for access",
+   "publisher": "IETF",
+   "n": 6602,
+   "count": 351,
+   "adoption_share": 0.0532,
+   "ci_low": 0.048,
+   "ci_high": 0.059,
+   "states": {
+    "present": 351,
+    "alias": 0,
+    "soft404": 972,
+    "absent": 5279,
+    "blocked": 1565,
+    "disallowed": 292,
+    "unreachable": 33
+   },
+   "strata": {
+    "dach": {
+     "n": 2076,
+     "count": 113,
+     "adoption_share": 0.0544,
+     "ci_low": 0.0454,
+     "ci_high": 0.0651
+    },
+    "italien": {
+     "n": 702,
+     "count": 50,
+     "adoption_share": 0.0712,
+     "ci_low": 0.0544,
+     "ci_high": 0.0927
+    },
+    "global-spitze": {
+     "n": 1101,
+     "count": 30,
+     "adoption_share": 0.0272,
+     "ci_low": 0.0191,
+     "ci_high": 0.0387
+    },
+    "global-breite": {
+     "n": 1917,
+     "count": 65,
+     "adoption_share": 0.0339,
+     "ci_low": 0.0266,
+     "ci_high": 0.043
+    },
+    "long-tail": {
+     "n": 806,
+     "count": 93,
+     "adoption_share": 0.1154,
+     "ci_low": 0.0951,
+     "ci_high": 0.1393
+    }
+   }
+  },
+  {
+   "route": "/llms-full.txt",
+   "tier": 3,
+   "purpose": "A whole website's content in a single file",
+   "publisher": "Answer.AI",
+   "n": 6767,
+   "count": 303,
+   "adoption_share": 0.0448,
+   "ci_low": 0.04,
+   "ci_high": 0.05,
+   "states": {
+    "present": 303,
+    "alias": 12,
+    "soft404": 986,
+    "absent": 5466,
+    "blocked": 1440,
+    "disallowed": 252,
+    "unreachable": 33
+   },
+   "strata": {
+    "dach": {
+     "n": 2136,
+     "count": 91,
+     "adoption_share": 0.0426,
+     "ci_low": 0.0348,
+     "ci_high": 0.0521
+    },
+    "italien": {
+     "n": 739,
+     "count": 46,
+     "adoption_share": 0.0622,
+     "ci_low": 0.0469,
+     "ci_high": 0.0821
+    },
+    "global-spitze": {
+     "n": 1125,
+     "count": 29,
+     "adoption_share": 0.0258,
+     "ci_low": 0.018,
+     "ci_high": 0.0368
+    },
+    "global-breite": {
+     "n": 1958,
+     "count": 67,
+     "adoption_share": 0.0342,
+     "ci_low": 0.027,
+     "ci_high": 0.0433
+    },
+    "long-tail": {
+     "n": 809,
+     "count": 70,
+     "adoption_share": 0.0865,
+     "ci_low": 0.069,
+     "ci_high": 0.108
+    }
+   }
+  },
+  {
+   "route": "/.well-known/ucp",
+   "tier": 4,
+   "purpose": "Which commerce capabilities a merchant offers agents",
+   "publisher": "Universal Commerce Protocol (UCP Tech Council)",
+   "n": 6262,
+   "count": 249,
+   "adoption_share": 0.0398,
+   "ci_low": 0.035,
+   "ci_high": 0.045,
+   "states": {
+    "present": 249,
+    "alias": 0,
+    "soft404": 934,
+    "absent": 5079,
+    "blocked": 1905,
+    "disallowed": 291,
+    "unreachable": 34
+   },
+   "strata": {
+    "dach": {
+     "n": 1965,
+     "count": 81,
+     "adoption_share": 0.0412,
+     "ci_low": 0.0332,
+     "ci_high": 0.051
+    },
+    "italien": {
+     "n": 683,
+     "count": 43,
+     "adoption_share": 0.063,
+     "ci_low": 0.047,
+     "ci_high": 0.0838
+    },
+    "global-spitze": {
+     "n": 1038,
+     "count": 16,
+     "adoption_share": 0.0154,
+     "ci_low": 0.0095,
+     "ci_high": 0.0249
+    },
+    "global-breite": {
+     "n": 1806,
+     "count": 39,
+     "adoption_share": 0.0216,
+     "ci_low": 0.0158,
+     "ci_high": 0.0294
+    },
+    "long-tail": {
+     "n": 770,
+     "count": 70,
+     "adoption_share": 0.0909,
+     "ci_low": 0.0725,
+     "ci_high": 0.1133
+    }
+   }
+  },
+  {
+   "route": "/.well-known/gpc.json",
+   "tier": 1,
+   "purpose": "Whether the site honors the data-sharing opt-out",
+   "publisher": "W3C Global Privacy Control",
+   "n": 6644,
+   "count": 187,
+   "adoption_share": 0.0281,
+   "ci_low": 0.024,
+   "ci_high": 0.032,
+   "states": {
+    "present": 187,
+    "alias": 0,
+    "soft404": 905,
+    "absent": 5552,
+    "blocked": 1513,
+    "disallowed": 309,
+    "unreachable": 26
+   },
+   "strata": {
+    "dach": {
+     "n": 2092,
+     "count": 54,
+     "adoption_share": 0.0258,
+     "ci_low": 0.0198,
+     "ci_high": 0.0336
+    },
+    "italien": {
+     "n": 704,
+     "count": 30,
+     "adoption_share": 0.0426,
+     "ci_low": 0.03,
+     "ci_high": 0.0602
+    },
+    "global-spitze": {
+     "n": 1104,
+     "count": 18,
+     "adoption_share": 0.0163,
+     "ci_low": 0.0103,
+     "ci_high": 0.0257
+    },
+    "global-breite": {
+     "n": 1933,
+     "count": 31,
+     "adoption_share": 0.016,
+     "ci_low": 0.0113,
+     "ci_high": 0.0227
+    },
+    "long-tail": {
+     "n": 811,
+     "count": 54,
+     "adoption_share": 0.0666,
+     "ci_low": 0.0513,
+     "ci_high": 0.0859
+    }
+   }
+  },
+  {
+   "route": "/security.txt",
+   "tier": 1,
+   "purpose": "Where to report a vulnerability, at the site root",
+   "publisher": "IETF",
+   "n": 6872,
+   "count": 82,
+   "adoption_share": 0.0119,
+   "ci_low": 0.01,
+   "ci_high": 0.015,
+   "states": {
+    "present": 82,
+    "alias": 88,
+    "soft404": 1009,
+    "absent": 5693,
+    "blocked": 1334,
+    "disallowed": 256,
+    "unreachable": 30
+   },
+   "strata": {
+    "dach": {
+     "n": 2182,
+     "count": 39,
+     "adoption_share": 0.0179,
+     "ci_low": 0.0131,
+     "ci_high": 0.0244
+    },
+    "italien": {
+     "n": 734,
+     "count": 7,
+     "adoption_share": 0.0095,
+     "ci_low": 0.0046,
+     "ci_high": 0.0196
+    },
+    "global-spitze": {
+     "n": 1142,
+     "count": 20,
+     "adoption_share": 0.0175,
+     "ci_low": 0.0113,
+     "ci_high": 0.0269
+    },
+    "global-breite": {
+     "n": 1995,
+     "count": 15,
+     "adoption_share": 0.0075,
+     "ci_low": 0.0045,
+     "ci_high": 0.0124
+    },
+    "long-tail": {
+     "n": 819,
+     "count": 1,
+     "adoption_share": 0.0012,
+     "ci_low": 0.0002,
+     "ci_high": 0.0069
+    }
+   }
+  },
+  {
+   "route": "/.well-known/traffic-advice",
+   "tier": 1,
+   "purpose": "Whether a caching proxy may prefetch pages",
+   "publisher": "Google (Private Prefetch Proxy)",
+   "n": 6590,
+   "count": 65,
+   "adoption_share": 0.0099,
+   "ci_low": 0.008,
+   "ci_high": 0.013,
+   "states": {
+    "present": 65,
+    "alias": 0,
+    "soft404": 967,
+    "absent": 5558,
+    "blocked": 1579,
+    "disallowed": 291,
+    "unreachable": 32
+   },
+   "strata": {
+    "dach": {
+     "n": 2071,
+     "count": 21,
+     "adoption_share": 0.0101,
+     "ci_low": 0.0066,
+     "ci_high": 0.0155
+    },
+    "italien": {
+     "n": 697,
+     "count": 11,
+     "adoption_share": 0.0158,
+     "ci_low": 0.0088,
+     "ci_high": 0.0281
+    },
+    "global-spitze": {
+     "n": 1102,
+     "count": 8,
+     "adoption_share": 0.0073,
+     "ci_low": 0.0036,
+     "ci_high": 0.0143
+    },
+    "global-breite": {
+     "n": 1914,
+     "count": 15,
+     "adoption_share": 0.0078,
+     "ci_low": 0.0047,
+     "ci_high": 0.0129
+    },
+    "long-tail": {
+     "n": 806,
+     "count": 10,
+     "adoption_share": 0.0124,
+     "ci_low": 0.0067,
+     "ci_high": 0.0227
+    }
+   }
+  },
+  {
+   "route": "/rsl.xml",
+   "tier": 3,
+   "purpose": "The license terms under which content may be used",
+   "publisher": "RSL Collective",
+   "n": 6646,
+   "count": 41,
+   "adoption_share": 0.0062,
+   "ci_low": 0.005,
+   "ci_high": 0.008,
+   "states": {
+    "present": 41,
+    "alias": 2,
+    "soft404": 987,
+    "absent": 5616,
+    "blocked": 1557,
+    "disallowed": 255,
+    "unreachable": 35
+   },
+   "strata": {
+    "dach": {
+     "n": 2101,
+     "count": 10,
+     "adoption_share": 0.0048,
+     "ci_low": 0.0025,
+     "ci_high": 0.0088
+    },
+    "italien": {
+     "n": 734,
+     "count": 3,
+     "adoption_share": 0.0041,
+     "ci_low": 0.0013,
+     "ci_high": 0.012
+    },
+    "global-spitze": {
+     "n": 1105,
+     "count": 4,
+     "adoption_share": 0.0036,
+     "ci_low": 0.0014,
+     "ci_high": 0.0093
+    },
+    "global-breite": {
+     "n": 1907,
+     "count": 11,
+     "adoption_share": 0.0058,
+     "ci_low": 0.0032,
+     "ci_high": 0.0103
+    },
+    "long-tail": {
+     "n": 799,
+     "count": 13,
+     "adoption_share": 0.0163,
+     "ci_low": 0.0095,
+     "ci_high": 0.0277
+    }
+   }
+  },
+  {
+   "route": "/.well-known/tdmrep.json",
+   "tier": 1,
+   "purpose": "Whether text and data may be mined automatically",
+   "publisher": "W3C TDM Reservation Protocol CG",
+   "n": 6647,
+   "count": 37,
+   "adoption_share": 0.0056,
+   "ci_low": 0.004,
+   "ci_high": 0.008,
+   "states": {
+    "present": 37,
+    "alias": 0,
+    "soft404": 902,
+    "absent": 5708,
+    "blocked": 1507,
+    "disallowed": 307,
+    "unreachable": 31
+   },
+   "strata": {
+    "dach": {
+     "n": 2093,
+     "count": 17,
+     "adoption_share": 0.0081,
+     "ci_low": 0.005,
+     "ci_high": 0.013
+    },
+    "italien": {
+     "n": 705,
+     "count": 5,
+     "adoption_share": 0.0071,
+     "ci_low": 0.003,
+     "ci_high": 0.0165
+    },
+    "global-spitze": {
+     "n": 1102,
+     "count": 5,
+     "adoption_share": 0.0045,
+     "ci_low": 0.0019,
+     "ci_high": 0.0106
+    },
+    "global-breite": {
+     "n": 1934,
+     "count": 8,
+     "adoption_share": 0.0041,
+     "ci_low": 0.002,
+     "ci_high": 0.0082
+    },
+    "long-tail": {
+     "n": 813,
+     "count": 2,
+     "adoption_share": 0.0025,
+     "ci_low": 0.0006,
+     "ci_high": 0.009
+    }
+   }
+  },
+  {
+   "route": "/.well-known/openid-configuration",
+   "tier": 1,
+   "purpose": "Where and how to sign in at this domain",
+   "publisher": "OpenID Foundation",
+   "n": 6596,
+   "count": 27,
+   "adoption_share": 0.0041,
+   "ci_low": 0.003,
+   "ci_high": 0.006,
+   "states": {
+    "present": 27,
+    "alias": 244,
+    "soft404": 964,
+    "absent": 5361,
+    "blocked": 1573,
+    "disallowed": 292,
+    "unreachable": 31
+   },
+   "strata": {
+    "dach": {
+     "n": 2073,
+     "count": 11,
+     "adoption_share": 0.0053,
+     "ci_low": 0.0029,
+     "ci_high": 0.0095
+    },
+    "italien": {
+     "n": 701,
+     "count": 1,
+     "adoption_share": 0.0014,
+     "ci_low": 0.0002,
+     "ci_high": 0.0081
+    },
+    "global-spitze": {
+     "n": 1093,
+     "count": 3,
+     "adoption_share": 0.0027,
+     "ci_low": 0.0009,
+     "ci_high": 0.0081
+    },
+    "global-breite": {
+     "n": 1919,
+     "count": 7,
+     "adoption_share": 0.0036,
+     "ci_low": 0.0017,
+     "ci_high": 0.0076
+    },
+    "long-tail": {
+     "n": 810,
+     "count": 5,
+     "adoption_share": 0.0062,
+     "ci_low": 0.0026,
+     "ci_high": 0.0144
+    }
+   }
+  },
+  {
+   "route": "/.well-known/api-catalog",
+   "tier": 1,
+   "purpose": "An index of the interfaces a domain offers",
+   "publisher": "IETF",
+   "n": 6631,
+   "count": 24,
+   "adoption_share": 0.0036,
+   "ci_low": 0.002,
+   "ci_high": 0.005,
+   "states": {
+    "present": 24,
+    "alias": 0,
+    "soft404": 963,
+    "absent": 5644,
+    "blocked": 1536,
+    "disallowed": 295,
+    "unreachable": 30
+   },
+   "strata": {
+    "dach": {
+     "n": 2087,
+     "count": 8,
+     "adoption_share": 0.0038,
+     "ci_low": 0.0019,
+     "ci_high": 0.0076
+    },
+    "italien": {
+     "n": 701,
+     "count": 1,
+     "adoption_share": 0.0014,
+     "ci_low": 0.0002,
+     "ci_high": 0.0081
+    },
+    "global-spitze": {
+     "n": 1104,
+     "count": 5,
+     "adoption_share": 0.0045,
+     "ci_low": 0.0019,
+     "ci_high": 0.0106
+    },
+    "global-breite": {
+     "n": 1926,
+     "count": 8,
+     "adoption_share": 0.0042,
+     "ci_low": 0.0021,
+     "ci_high": 0.0082
+    },
+    "long-tail": {
+     "n": 813,
+     "count": 2,
+     "adoption_share": 0.0025,
+     "ci_low": 0.0006,
+     "ci_high": 0.009
+    }
+   }
+  },
+  {
+   "route": "/ai.txt",
+   "tier": 3,
+   "purpose": "Which content is withheld from AI training",
+   "publisher": "Spawning",
+   "n": 6777,
+   "count": 16,
+   "adoption_share": 0.0024,
+   "ci_low": 0.001,
+   "ci_high": 0.004,
+   "states": {
+    "present": 16,
+    "alias": 1,
+    "soft404": 997,
+    "absent": 5763,
+    "blocked": 1433,
+    "disallowed": 251,
+    "unreachable": 31
+   },
+   "strata": {
+    "dach": {
+     "n": 2141,
+     "count": 9,
+     "adoption_share": 0.0042,
+     "ci_low": 0.0022,
+     "ci_high": 0.008
+    },
+    "italien": {
+     "n": 740,
+     "count": 1,
+     "adoption_share": 0.0014,
+     "ci_low": 0.0002,
+     "ci_high": 0.0077
+    },
+    "global-spitze": {
+     "n": 1125,
+     "count": 1,
+     "adoption_share": 0.0009,
+     "ci_low": 0.0001,
+     "ci_high": 0.0051
+    },
+    "global-breite": {
+     "n": 1961,
+     "count": 5,
+     "adoption_share": 0.0025,
+     "ci_low": 0.001,
+     "ci_high": 0.006
+    },
+    "long-tail": {
+     "n": 810,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0048
+    }
+   }
+  },
+  {
+   "route": "/.well-known/agent-skills/index.json",
+   "tier": 4,
+   "purpose": "Which agent skills a domain offers, with version and digest",
+   "publisher": "Cloudflare (Agent Skills Discovery RFC)",
+   "n": 6251,
+   "count": 14,
+   "adoption_share": 0.0022,
+   "ci_low": 0.001,
+   "ci_high": 0.004,
+   "states": {
+    "present": 14,
+    "alias": 0,
+    "soft404": 873,
+    "absent": 5364,
+    "blocked": 1902,
+    "disallowed": 308,
+    "unreachable": 31
+   },
+   "strata": {
+    "dach": {
+     "n": 1969,
+     "count": 4,
+     "adoption_share": 0.002,
+     "ci_low": 0.0007,
+     "ci_high": 0.0053
+    },
+    "italien": {
+     "n": 682,
+     "count": 1,
+     "adoption_share": 0.0015,
+     "ci_low": 0.0002,
+     "ci_high": 0.0083
+    },
+    "global-spitze": {
+     "n": 1032,
+     "count": 3,
+     "adoption_share": 0.0029,
+     "ci_low": 0.0009,
+     "ci_high": 0.0086
+    },
+    "global-breite": {
+     "n": 1799,
+     "count": 3,
+     "adoption_share": 0.0017,
+     "ci_low": 0.0005,
+     "ci_high": 0.0049
+    },
+    "long-tail": {
+     "n": 769,
+     "count": 3,
+     "adoption_share": 0.0039,
+     "ci_low": 0.0013,
+     "ci_high": 0.0115
+    }
+   }
+  },
+  {
+   "route": "/.well-known/mcp/server-card.json",
+   "tier": 4,
+   "purpose": "Self-description of a site's MCP server for clients",
+   "publisher": "no registered publisher — singular variant of MCP SEP-2127, checked by Cloudflare's Agent Readiness Score",
+   "n": 6249,
+   "count": 14,
+   "adoption_share": 0.0022,
+   "ci_low": 0.001,
+   "ci_high": 0.004,
+   "states": {
+    "present": 14,
+    "alias": 3,
+    "soft404": 870,
+    "absent": 5362,
+    "blocked": 1904,
+    "disallowed": 308,
+    "unreachable": 31
+   },
+   "strata": {
+    "dach": {
+     "n": 1967,
+     "count": 6,
+     "adoption_share": 0.0031,
+     "ci_low": 0.0013,
+     "ci_high": 0.0067
+    },
+    "italien": {
+     "n": 683,
+     "count": 1,
+     "adoption_share": 0.0015,
+     "ci_low": 0.0002,
+     "ci_high": 0.0083
+    },
+    "global-spitze": {
+     "n": 1030,
+     "count": 3,
+     "adoption_share": 0.0029,
+     "ci_low": 0.0009,
+     "ci_high": 0.0086
+    },
+    "global-breite": {
+     "n": 1801,
+     "count": 2,
+     "adoption_share": 0.0011,
+     "ci_low": 0.0003,
+     "ci_high": 0.0041
+    },
+    "long-tail": {
+     "n": 768,
+     "count": 2,
+     "adoption_share": 0.0026,
+     "ci_low": 0.0007,
+     "ci_high": 0.0095
+    }
+   }
+  },
+  {
+   "route": "/.well-known/ai-catalog.json",
+   "tier": 2,
+   "purpose": "What content and services a domain offers AI agents",
+   "publisher": "AI Catalog WG (Linux Foundation), Google, Microsoft",
+   "n": 6560,
+   "count": 12,
+   "adoption_share": 0.0018,
+   "ci_low": 0.001,
+   "ci_high": 0.003,
+   "states": {
+    "present": 12,
+    "alias": 0,
+    "soft404": 898,
+    "absent": 5650,
+    "blocked": 1591,
+    "disallowed": 308,
+    "unreachable": 33
+   },
+   "strata": {
+    "dach": {
+     "n": 2064,
+     "count": 2,
+     "adoption_share": 0.001,
+     "ci_low": 0.0002,
+     "ci_high": 0.0036
+    },
+    "italien": {
+     "n": 696,
+     "count": 3,
+     "adoption_share": 0.0043,
+     "ci_low": 0.0014,
+     "ci_high": 0.0126
+    },
+    "global-spitze": {
+     "n": 1089,
+     "count": 1,
+     "adoption_share": 0.0009,
+     "ci_low": 0.0001,
+     "ci_high": 0.0052
+    },
+    "global-breite": {
+     "n": 1905,
+     "count": 3,
+     "adoption_share": 0.0016,
+     "ci_low": 0.0005,
+     "ci_high": 0.0047
+    },
+    "long-tail": {
+     "n": 806,
+     "count": 3,
+     "adoption_share": 0.0037,
+     "ci_low": 0.0012,
+     "ci_high": 0.0109
+    }
+   }
+  },
+  {
+   "route": "/openapi.json",
+   "tier": 2,
+   "purpose": "A description of an interface for other programs",
+   "publisher": "OpenAPI Initiative",
+   "n": 6666,
+   "count": 9,
+   "adoption_share": 0.0014,
+   "ci_low": 0.001,
+   "ci_high": 0.003,
+   "states": {
+    "present": 9,
+    "alias": 0,
+    "soft404": 998,
+    "absent": 5659,
+    "blocked": 1514,
+    "disallowed": 270,
+    "unreachable": 42
+   },
+   "strata": {
+    "dach": {
+     "n": 2107,
+     "count": 1,
+     "adoption_share": 0.0005,
+     "ci_low": 0,
+     "ci_high": 0.0027
+    },
+    "italien": {
+     "n": 733,
+     "count": 2,
+     "adoption_share": 0.0027,
+     "ci_low": 0.0007,
+     "ci_high": 0.0099
+    },
+    "global-spitze": {
+     "n": 1099,
+     "count": 2,
+     "adoption_share": 0.0018,
+     "ci_low": 0.0004,
+     "ci_high": 0.0067
+    },
+    "global-breite": {
+     "n": 1924,
+     "count": 1,
+     "adoption_share": 0.0005,
+     "ci_low": 0,
+     "ci_high": 0.003
+    },
+    "long-tail": {
+     "n": 803,
+     "count": 3,
+     "adoption_share": 0.0037,
+     "ci_low": 0.0012,
+     "ci_high": 0.011
+    }
+   }
+  },
+  {
+   "route": "/.well-known/ai-plugin.json",
+   "tier": 4,
+   "purpose": "Instructions for a chatbot to operate a service",
+   "publisher": "OpenAI",
+   "n": 6406,
+   "count": 6,
+   "adoption_share": 0.0009,
+   "ci_low": 0,
+   "ci_high": 0.002,
+   "states": {
+    "present": 6,
+    "alias": 0,
+    "soft404": 890,
+    "absent": 5510,
+    "blocked": 1744,
+    "disallowed": 309,
+    "unreachable": 33
+   },
+   "strata": {
+    "dach": {
+     "n": 2014,
+     "count": 1,
+     "adoption_share": 0.0005,
+     "ci_low": 0,
+     "ci_high": 0.0029
+    },
+    "italien": {
+     "n": 685,
+     "count": 2,
+     "adoption_share": 0.0029,
+     "ci_low": 0.0008,
+     "ci_high": 0.0106
+    },
+    "global-spitze": {
+     "n": 1064,
+     "count": 2,
+     "adoption_share": 0.0019,
+     "ci_low": 0.0005,
+     "ci_high": 0.0069
+    },
+    "global-breite": {
+     "n": 1856,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0021
+    },
+    "long-tail": {
+     "n": 787,
+     "count": 1,
+     "adoption_share": 0.0013,
+     "ci_low": 0.0002,
+     "ci_high": 0.0072
+    }
+   }
+  },
+  {
+   "route": "/.well-known/mcp.json",
+   "tier": 2,
+   "purpose": "Which tool servers a domain provides for AI",
+   "publisher": "Model Context Protocol",
+   "n": 6545,
+   "count": 6,
+   "adoption_share": 0.0009,
+   "ci_low": 0,
+   "ci_high": 0.002,
+   "states": {
+    "present": 6,
+    "alias": 0,
+    "soft404": 904,
+    "absent": 5635,
+    "blocked": 1607,
+    "disallowed": 308,
+    "unreachable": 32
+   },
+   "strata": {
+    "dach": {
+     "n": 2061,
+     "count": 1,
+     "adoption_share": 0.0005,
+     "ci_low": 0,
+     "ci_high": 0.0028
+    },
+    "italien": {
+     "n": 694,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0056
+    },
+    "global-spitze": {
+     "n": 1086,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0036
+    },
+    "global-breite": {
+     "n": 1900,
+     "count": 2,
+     "adoption_share": 0.0011,
+     "ci_low": 0.0002,
+     "ci_high": 0.0039
+    },
+    "long-tail": {
+     "n": 804,
+     "count": 3,
+     "adoption_share": 0.0037,
+     "ci_low": 0.0012,
+     "ci_high": 0.011
+    }
+   }
+  },
+  {
+   "route": "/.well-known/agent-card.json",
+   "tier": 2,
+   "purpose": "What a software agent can do and how to address it",
+   "publisher": "A2A Project (Linux Foundation)",
+   "n": 6566,
+   "count": 4,
+   "adoption_share": 0.0006,
+   "ci_low": 0,
+   "ci_high": 0.002,
+   "states": {
+    "present": 4,
+    "alias": 0,
+    "soft404": 898,
+    "absent": 5664,
+    "blocked": 1588,
+    "disallowed": 308,
+    "unreachable": 30
+   },
+   "strata": {
+    "dach": {
+     "n": 2065,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0019
+    },
+    "italien": {
+     "n": 696,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0055
+    },
+    "global-spitze": {
+     "n": 1087,
+     "count": 1,
+     "adoption_share": 0.0009,
+     "ci_low": 0.0001,
+     "ci_high": 0.0052
+    },
+    "global-breite": {
+     "n": 1909,
+     "count": 2,
+     "adoption_share": 0.001,
+     "ci_low": 0.0002,
+     "ci_high": 0.0039
+    },
+    "long-tail": {
+     "n": 809,
+     "count": 1,
+     "adoption_share": 0.0012,
+     "ci_low": 0.0002,
+     "ci_high": 0.007
+    }
+   }
+  },
+  {
+   "route": "/.well-known/ai.txt",
+   "tier": 3,
+   "purpose": "The same AI usage rules in the well-known folder",
+   "publisher": "Spawning",
+   "n": 6443,
+   "count": 4,
+   "adoption_share": 0.0006,
+   "ci_low": 0,
+   "ci_high": 0.002,
+   "states": {
+    "present": 4,
+    "alias": 0,
+    "soft404": 872,
+    "absent": 5567,
+    "blocked": 1723,
+    "disallowed": 295,
+    "unreachable": 31
+   },
+   "strata": {
+    "dach": {
+     "n": 2026,
+     "count": 2,
+     "adoption_share": 0.001,
+     "ci_low": 0.0002,
+     "ci_high": 0.0036
+    },
+    "italien": {
+     "n": 688,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0056
+    },
+    "global-spitze": {
+     "n": 1071,
+     "count": 1,
+     "adoption_share": 0.0009,
+     "ci_low": 0.0001,
+     "ci_high": 0.0053
+    },
+    "global-breite": {
+     "n": 1865,
+     "count": 1,
+     "adoption_share": 0.0005,
+     "ci_low": 0,
+     "ci_high": 0.0031
+    },
+    "long-tail": {
+     "n": 793,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0049
+    }
+   }
+  },
+  {
+   "route": "/.well-known/did.json",
+   "tier": 2,
+   "purpose": "A domain's provable identity without a central party",
+   "publisher": "W3C",
+   "n": 6536,
+   "count": 3,
+   "adoption_share": 0.0005,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 3,
+    "alias": 0,
+    "soft404": 899,
+    "absent": 5634,
+    "blocked": 1614,
+    "disallowed": 308,
+    "unreachable": 34
+   },
+   "strata": {
+    "dach": {
+     "n": 2056,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0019
+    },
+    "italien": {
+     "n": 698,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0055
+    },
+    "global-spitze": {
+     "n": 1087,
+     "count": 2,
+     "adoption_share": 0.0018,
+     "ci_low": 0.0005,
+     "ci_high": 0.0067
+    },
+    "global-breite": {
+     "n": 1897,
+     "count": 1,
+     "adoption_share": 0.0005,
+     "ci_low": 0,
+     "ci_high": 0.003
+    },
+    "long-tail": {
+     "n": 798,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0048
+    }
+   }
+  },
+  {
+   "route": "/.well-known/dnt-policy.txt",
+   "tier": 1,
+   "purpose": "A pledge not to track visitors across sites",
+   "publisher": "EFF",
+   "n": 6611,
+   "count": 2,
+   "adoption_share": 0.0003,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 2,
+    "alias": 0,
+    "soft404": 893,
+    "absent": 5716,
+    "blocked": 1553,
+    "disallowed": 295,
+    "unreachable": 33
+   },
+   "strata": {
+    "dach": {
+     "n": 2084,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0019
+    },
+    "italien": {
+     "n": 701,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0055
+    },
+    "global-spitze": {
+     "n": 1102,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0035
+    },
+    "global-breite": {
+     "n": 1915,
+     "count": 1,
+     "adoption_share": 0.0005,
+     "ci_low": 0,
+     "ci_high": 0.003
+    },
+    "long-tail": {
+     "n": 809,
+     "count": 1,
+     "adoption_share": 0.0012,
+     "ci_low": 0.0002,
+     "ci_high": 0.007
+    }
+   }
+  },
+  {
+   "route": "/.well-known/host-meta",
+   "tier": 1,
+   "purpose": "Pointers to a domain's other points of information",
+   "publisher": "IETF",
+   "n": 6612,
+   "count": 2,
+   "adoption_share": 0.0003,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 2,
+    "alias": 0,
+    "soft404": 956,
+    "absent": 5654,
+    "blocked": 1558,
+    "disallowed": 291,
+    "unreachable": 31
+   },
+   "strata": {
+    "dach": {
+     "n": 2080,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0019
+    },
+    "italien": {
+     "n": 703,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0055
+    },
+    "global-spitze": {
+     "n": 1101,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0035
+    },
+    "global-breite": {
+     "n": 1917,
+     "count": 2,
+     "adoption_share": 0.001,
+     "ci_low": 0.0002,
+     "ci_high": 0.0038
+    },
+    "long-tail": {
+     "n": 811,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0048
+    }
+   }
+  },
+  {
+   "route": "/.well-known/agent.json",
+   "tier": 2,
+   "purpose": "An agent's capabilities, under the older file name",
+   "publisher": "A2A Project (Linux Foundation)",
+   "n": 6556,
+   "count": 1,
+   "adoption_share": 0.0002,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 1,
+    "alias": 3,
+    "soft404": 894,
+    "absent": 5658,
+    "blocked": 1595,
+    "disallowed": 308,
+    "unreachable": 33
+   },
+   "strata": {
+    "dach": {
+     "n": 2063,
+     "count": 1,
+     "adoption_share": 0.0005,
+     "ci_low": 0,
+     "ci_high": 0.0028
+    },
+    "italien": {
+     "n": 696,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0055
+    },
+    "global-spitze": {
+     "n": 1085,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0036
+    },
+    "global-breite": {
+     "n": 1906,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0021
+    },
+    "long-tail": {
+     "n": 806,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0048
+    }
+   }
+  },
+  {
+   "route": "/.well-known/llms.txt",
+   "tier": 4,
+   "purpose": "A table of contents for language models, in well-known",
+   "publisher": "Answer.AI",
+   "n": 6403,
+   "count": 1,
+   "adoption_share": 0.0002,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 1,
+    "alias": 12,
+    "soft404": 874,
+    "absent": 5516,
+    "blocked": 1760,
+    "disallowed": 295,
+    "unreachable": 34
+   },
+   "strata": {
+    "dach": {
+     "n": 2010,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.002
+    },
+    "italien": {
+     "n": 690,
+     "count": 1,
+     "adoption_share": 0.0014,
+     "ci_low": 0.0002,
+     "ci_high": 0.0082
+    },
+    "global-spitze": {
+     "n": 1067,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0036
+    },
+    "global-breite": {
+     "n": 1849,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0021
+    },
+    "long-tail": {
+     "n": 787,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0049
+    }
+   }
+  },
+  {
+   "route": "/.well-known/mcp-server",
+   "tier": 2,
+   "purpose": "Where to reach a domain's tool server",
+   "publisher": "IETF (individual draft)",
+   "n": 6559,
+   "count": 1,
+   "adoption_share": 0.0002,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 1,
+    "alias": 0,
+    "soft404": 940,
+    "absent": 5618,
+    "blocked": 1610,
+    "disallowed": 291,
+    "unreachable": 32
+   },
+   "strata": {
+    "dach": {
+     "n": 2060,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0019
+    },
+    "italien": {
+     "n": 698,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0055
+    },
+    "global-spitze": {
+     "n": 1092,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0036
+    },
+    "global-breite": {
+     "n": 1904,
+     "count": 1,
+     "adoption_share": 0.0005,
+     "ci_low": 0,
+     "ci_high": 0.003
+    },
+    "long-tail": {
+     "n": 805,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0048
+    }
+   }
+  },
+  {
+   "route": "/.well-known/webfinger",
+   "tier": 1,
+   "purpose": "Who is behind an address at this domain",
+   "publisher": "IETF",
+   "n": 6483,
+   "count": 1,
+   "adoption_share": 0.0002,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 1,
+    "alias": 0,
+    "soft404": 944,
+    "absent": 5538,
+    "blocked": 1684,
+    "disallowed": 291,
+    "unreachable": 34
+   },
+   "strata": {
+    "dach": {
+     "n": 2038,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0019
+    },
+    "italien": {
+     "n": 696,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0055
+    },
+    "global-spitze": {
+     "n": 1091,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0036
+    },
+    "global-breite": {
+     "n": 1865,
+     "count": 1,
+     "adoption_share": 0.0005,
+     "ci_low": 0,
+     "ci_high": 0.0031
+    },
+    "long-tail": {
+     "n": 793,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0049
+    }
+   }
+  },
+  {
+   "route": "/swagger.json",
+   "tier": 3,
+   "purpose": "An interface description under the older file name",
+   "publisher": "SmartBear (Swagger)",
+   "n": 6595,
+   "count": 1,
+   "adoption_share": 0.0002,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 1,
+    "alias": 0,
+    "soft404": 976,
+    "absent": 5618,
+    "blocked": 1589,
+    "disallowed": 268,
+    "unreachable": 40
+   },
+   "strata": {
+    "dach": {
+     "n": 2089,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0019
+    },
+    "italien": {
+     "n": 728,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0053
+    },
+    "global-spitze": {
+     "n": 1080,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0036
+    },
+    "global-breite": {
+     "n": 1898,
+     "count": 1,
+     "adoption_share": 0.0005,
+     "ci_low": 0,
+     "ci_high": 0.003
+    },
+    "long-tail": {
+     "n": 800,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0048
+    }
+   }
+  },
+  {
+   "route": "/.well-known/openapi.json",
+   "tier": 2,
+   "purpose": "An interface description in the well-known folder",
+   "publisher": "OpenAPI Initiative",
+   "n": 6527,
+   "count": 0,
+   "adoption_share": 0,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 0,
+    "alias": 0,
+    "soft404": 898,
+    "absent": 5629,
+    "blocked": 1619,
+    "disallowed": 309,
+    "unreachable": 37
+   },
+   "strata": {
+    "dach": {
+     "n": 2052,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0019
+    },
+    "italien": {
+     "n": 694,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0056
+    },
+    "global-spitze": {
+     "n": 1086,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0036
+    },
+    "global-breite": {
+     "n": 1894,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0021
+    },
+    "long-tail": {
+     "n": 801,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0048
+    }
+   }
+  },
+  {
+   "route": "/.well-known/openid-federation",
+   "tier": 1,
+   "purpose": "Which federation a party provably belongs to",
+   "publisher": "OpenID Foundation",
+   "n": 6598,
+   "count": 0,
+   "adoption_share": 0,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 0,
+    "alias": 0,
+    "soft404": 954,
+    "absent": 5644,
+    "blocked": 1569,
+    "disallowed": 291,
+    "unreachable": 34
+   },
+   "strata": {
+    "dach": {
+     "n": 2074,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0019
+    },
+    "italien": {
+     "n": 700,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0055
+    },
+    "global-spitze": {
+     "n": 1101,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0035
+    },
+    "global-breite": {
+     "n": 1915,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0021
+    },
+    "long-tail": {
+     "n": 808,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0048
+    }
+   }
+  },
+  {
+   "route": "/.well-known/x402.json",
+   "tier": 2,
+   "purpose": "The price and payment route for machine requests",
+   "publisher": "Coinbase, Cloudflare",
+   "n": 6546,
+   "count": 0,
+   "adoption_share": 0,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 0,
+    "alias": 0,
+    "soft404": 899,
+    "absent": 5647,
+    "blocked": 1607,
+    "disallowed": 308,
+    "unreachable": 31
+   },
+   "strata": {
+    "dach": {
+     "n": 2062,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0019
+    },
+    "italien": {
+     "n": 696,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0055
+    },
+    "global-spitze": {
+     "n": 1084,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0036
+    },
+    "global-breite": {
+     "n": 1902,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0021
+    },
+    "long-tail": {
+     "n": 802,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0048
+    }
+   }
+  },
+  {
+   "route": "/ai-plugin.json",
+   "tier": 4,
+   "purpose": "The same chatbot instructions, at the site root",
+   "publisher": "OpenAI",
+   "n": 6631,
+   "count": 0,
+   "adoption_share": 0,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 0,
+    "alias": 0,
+    "soft404": 1021,
+    "absent": 5610,
+    "blocked": 1560,
+    "disallowed": 267,
+    "unreachable": 34
+   },
+   "strata": {
+    "dach": {
+     "n": 2096,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0019
+    },
+    "italien": {
+     "n": 733,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0053
+    },
+    "global-spitze": {
+     "n": 1095,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0035
+    },
+    "global-breite": {
+     "n": 1910,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0021
+    },
+    "long-tail": {
+     "n": 797,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0048
+    }
+   }
+  },
+  {
+   "route": "/mcp.json",
+   "tier": 4,
+   "purpose": "A machine-readable list of a site's MCP endpoints, at the root",
+   "publisher": "Anthropic et al. (MCP) — root-path variant not specified",
+   "n": 6623,
+   "count": 0,
+   "adoption_share": 0,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 0,
+    "alias": 0,
+    "soft404": 1026,
+    "absent": 5597,
+    "blocked": 1566,
+    "disallowed": 267,
+    "unreachable": 36
+   },
+   "strata": {
+    "dach": {
+     "n": 2086,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0019
+    },
+    "italien": {
+     "n": 733,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0053
+    },
+    "global-spitze": {
+     "n": 1095,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0035
+    },
+    "global-breite": {
+     "n": 1908,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0021
+    },
+    "long-tail": {
+     "n": 801,
+     "count": 0,
+     "adoption_share": 0,
+     "ci_low": 0,
+     "ci_high": 0.0048
+    }
+   }
+  }
+ ]
+}

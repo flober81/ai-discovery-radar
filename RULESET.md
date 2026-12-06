@@ -285,6 +285,22 @@ and recompute any share under a different denominator. Hosts that did not
 answer at all are not in these columns (see `unreachable` above); together
 with `reachable_hosts` and the sample size they complete the picture.
 
+**Strata per route (from v2026.12).** The 10,000-source panel file also
+carries the five strata of the frame (`dach`, `italien`, `global-spitze`,
+`global-breite`, `long-tail`; how they are drawn is described under *Sample frame*).
+At the top level, `strata` gives for each stratum its size in the frame
+(`frame_sources`), the number of its sources in this run (`sources_in_run`)
+and how many of them answered (`reachable_hosts`). Each route row carries
+`strata` with `n`, `count`, `adoption_share` and the Wilson interval per
+stratum; in the CSV these are the columns `stratum_<name>_n` and
+`stratum_<name>_count` (hyphens written as underscores). Over the five strata,
+`n` and `count` add up exactly to the row's `n` and `count` — the generator
+refuses to write a file where they do not. The panel takes every stratum in the
+same proportion and the published share is **not weighted**; with these fields a
+reader can see how far the strata differ and apply a weighting of their own.
+Files released before v2026.12 do not carry these fields and are not
+back-filled.
+
 Files released before v2026.10 do **not** carry these fields and are not
 back-filled. Nothing about their numbers would change — only fields would be
 added — but a published file that quietly gains content is no longer the file
@@ -309,7 +325,7 @@ generation.
 | 0.3.1 | 2026-08-21 | JSON schema check unwraps the **canonical array form** (TDMRep: `[{"tdm-reservation":1}]`). 29 valid files had been misclassified as `soft404` and resurfaced as header-only declarations. |
 | 0.3.2 | 2026-08-22 | Archive truncation now marks itself, and readers of older archives infer the mark. The 2 KB archive trim silently cut large JSON bodies; the classifier parsed the fragment, failed, and judged `soft404` — valid files (systematically the *large* ones) were counted as forgeries. Additionally: bot-wall signatures are matched after decoding numeric HTML entities — one major vendor's wall had never been recognised in 14 months, so **no vendor breakdown of walls is published for runs before this version**. |
 | 0.4.0 | 2026-10-01 | A parseable JSON body at `/.well-known/tdmrep.json` that carries no spec field but is **not the host's catch-all** now counts as `present` with the flag `via: file-unset` — an implementation with an unset rule, rather than a forged page. Both figures are reported (`present` and `present − viaFileUnset`); the old figure remains derivable for every run. Committed in https://github.com/w3c-cg/tdm-reservation-protocol/issues/62. Measured effect on the September archive: 28 → 29; on the October run: 43 under both rules. The clause "not the host's catch-all" does most of the work — the empty-array files this rule was written for are served on 13 paths each and stay excluded. |
-| 0.5.0 | from the December 2026 run | Two alignments of the code with this document, found in an internal review on 2026-11-11. **(1) Every 5xx status is `blocked`**, not only 503; 500/502/504 had been counted as `absent` and sat in the denominator (November 2026 panel: 54–72 hosts per route). **(2) Three extensionless routes are judged as JSON** (`/.well-known/ucp`, `/.well-known/openid-configuration`, `/.well-known/traffic-advice`). Runs published under 0.4.0 keep their numbers and remain reproducible from the archive under 0.4.0. Independent of the ruleset version and already in force since 2026-11-11: a `robots.txt` answering 5xx means "fully disallowed". |
+| 0.5.0 | from the December 2026 run | Four changes. (1) and (2) align the code with this document (internal review, 2026-11-11). **(1) Every 5xx status is `blocked`**, not only 503; 500/502/504 had been counted as `absent` and sat in the denominator (November 2026 panel: 54–72 hosts per route). **(2) Three extensionless routes are judged as JSON** (`/.well-known/ucp`, `/.well-known/openid-configuration`, `/.well-known/traffic-advice`). Runs published under 0.4.0 keep their numbers and remain reproducible from the archive under 0.4.0. Independent of the ruleset version and already in force since 2026-11-11: a `robots.txt` answering 5xx means "fully disallowed". **(3) A Cloudflare challenge pattern no longer counts as a bot wall by itself** (erratum E-41): the marker `challenge-platform` also appears in ordinary pages and robots.txt lines behind Cloudflare. From 0.5.0 a Cloudflare match is `blocked` only with a rejecting status (401/403/429/451/503), with a strong challenge marker in the archived body, or when a 2xx body was truncated in the archive; otherwise the status decides as for any answer (November 2026 run: 1,735 error pages had been counted as `blocked` instead of `absent`). **(4) Three more user-initiated fetchers** in the robots.txt self-contradiction check: `Google-Agent`, `Google-GeminiNotebook` and its former name `Google-NotebookLM`. **Not part of the ruleset, but in force from the same run:** four corrections of the measuring instrument (errata E-37 to E-40) — a missing intermediate certificate counts as a TLS error, a connection closed right after it is opened as `closed`, a host that blocks only `/.well-known/` is no longer treated as turning us away, and the TLS handshake matches a current browser. They change which hosts are reachable and which routes are measured, and therefore `n`; the probe version stayed at 0.3.0. From December 2026 every such change raises the probe version. |
 
 Errors we find in our own measurement are documented in the version history
 above rather than silently corrected; the private repository keeps the full

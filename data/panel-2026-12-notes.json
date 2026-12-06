@@ -1,0 +1,319 @@
+{
+  "run": "panel-2026-12",
+  "source_run": "monat-2026-12-block-a",
+  "ruleset": "0.5.0",
+  "about": "Counts and denominators behind the notes under the table in README.md, which give shares only; one group per note, nothing that is not in the text. Aggregates only: no hosts, no domains. Field names inside the groups are German, as in the lab.",
+  "notes": {
+    "headline_cloudflare": {
+      "lesbar": 6923,
+      "traegt": 538,
+      "quote": {
+        "n": 538,
+        "base": 6923,
+        "pct": 7.77,
+        "lo": 7.2,
+        "hi": 8.4
+      }
+    },
+    "headline_cloudflare_previous_month": {
+      "lauf": "monat-2026-11-block-c",
+      "lesbar": 6951,
+      "traegt": 548,
+      "quote": {
+        "n": 548,
+        "base": 6951,
+        "pct": 7.88,
+        "lo": 7.3,
+        "hi": 8.5
+      }
+    },
+    "cloudflare_new_form_sections": {
+      "lesbar": 6923,
+      "neueForm": 431,
+      "nurTraining": 392,
+      "mitAgenten": 39,
+      "mitSuche": 6
+    },
+    "cloudflare_pair": {
+      "n": 548,
+      "marker": {
+        "traegtBlock": 411,
+        "lesbar": 435,
+        "pct": 94.48,
+        "lo": 91.9,
+        "hi": 96.3
+      },
+      "praeambel": {
+        "traegtBlock": 96,
+        "lesbar": 104,
+        "pct": 92.31,
+        "lo": 85.6,
+        "hi": 96.1
+      },
+      "nichtLesbar": 4,
+      "nichtErreichbar": 5,
+      "nichtLesbarAnteil": {
+        "n": 4,
+        "base": 543,
+        "pct": 0.74,
+        "lo": 0.3,
+        "hi": 1.9
+      },
+      "nichtLesbarPanel": {
+        "n": 1627,
+        "base": 8550,
+        "pct": 19.03,
+        "lo": 18.2,
+        "hi": 19.9
+      }
+    },
+    "content_signal": {
+      "base": 6459,
+      "mitSignal": {
+        "n": 539,
+        "pct": 8.34,
+        "lo": 7.7,
+        "hi": 9
+      },
+      "davonImVerwaltetenBlock": {
+        "n": 447,
+        "pct": 6.92,
+        "lo": 6.3,
+        "hi": 7.6
+      },
+      "ohneVerwaltetenBlock": {
+        "n": 92,
+        "pct": 1.42,
+        "lo": 1.2,
+        "hi": 1.7
+      }
+    },
+    "platform": {
+      "hosts": 8550,
+      "erkannt": 231,
+      "routen": {
+        "/rsl.xml": {
+          "funde": 41,
+          "davon": 39,
+          "anteil": 95.1,
+          "ohne": {
+            "n": 2,
+            "base": 6418,
+            "pct": 0.03,
+            "lo": 0,
+            "hi": 0.1
+          }
+        },
+        "/.well-known/ucp": {
+          "funde": 249,
+          "davon": 225,
+          "anteil": 90.4,
+          "ohne": {
+            "n": 24,
+            "base": 6033,
+            "pct": 0.4,
+            "lo": 0.3,
+            "hi": 0.6
+          }
+        },
+        "/.well-known/gpc.json": {
+          "funde": 187,
+          "davon": 166,
+          "anteil": 88.8,
+          "ohne": {
+            "n": 21,
+            "base": 6415,
+            "pct": 0.33,
+            "lo": 0.2,
+            "hi": 0.5
+          }
+        },
+        "/llms-full.txt": {
+          "funde": 303,
+          "davon": 218,
+          "anteil": 71.9,
+          "ohne": {
+            "n": 85,
+            "base": 6537,
+            "pct": 1.3,
+            "lo": 1.1,
+            "hi": 1.6
+          }
+        },
+        "/.well-known/oauth-protected-resource": {
+          "funde": 351,
+          "davon": 224,
+          "anteil": 63.8,
+          "ohne": {
+            "n": 127,
+            "base": 6372,
+            "pct": 1.99,
+            "lo": 1.7,
+            "hi": 2.4
+          }
+        },
+        "/.well-known/oauth-authorization-server": {
+          "funde": 376,
+          "davon": 224,
+          "anteil": 59.6,
+          "ohne": {
+            "n": 152,
+            "base": 6364,
+            "pct": 2.39,
+            "lo": 2,
+            "hi": 2.8
+          }
+        },
+        "/llms.txt": {
+          "funde": 1061,
+          "davon": 225,
+          "anteil": 21.2,
+          "ohne": {
+            "n": 836,
+            "base": 6557,
+            "pct": 12.75,
+            "lo": 12,
+            "hi": 13.6
+          }
+        }
+      }
+    },
+    "markdown": {
+      "panel": {
+        "n": 173,
+        "basis": 6637,
+        "pct": 2.61,
+        "lo": 2.2,
+        "hi": 3
+      },
+      "describedby": {
+        "n": 21
+      },
+      "alternate": {
+        "n": 3,
+        "untergrenze": true
+      },
+      "markdownStartseitenOhneHead": 173
+    },
+    "tdmrep_panel": {
+      "neu": 37,
+      "alt": 37,
+      "base": 6647
+    },
+    "rsl_license_record": {
+      "licenseRecordOrgs": 3,
+      "zeigtAufRslXml": 1
+    },
+    "llms_elsewhere": {
+      "orgs": 3
+    },
+    "robots_usable_base": 6459,
+    "dns": {
+      "n": 10000,
+      "agentSpec": 0,
+      "mcpKandidaten": 1
+    },
+    "ai_catalog": {
+      "panel1000": {
+        "vorher": {
+          "n": 0,
+          "base": 675
+        },
+        "jetzt": {
+          "n": 0,
+          "base": 651
+        }
+      },
+      "panel10000": {
+        "n": 12,
+        "base": 6560,
+        "pct": 0.18,
+        "lo": 0.1,
+        "hi": 0.3
+      }
+    },
+    "paired_panel": {
+      "nGepaart": 7564,
+      "routen": {
+        "/sitemap.xml": {
+          "n": 6616,
+          "bleibt": 3540,
+          "neu": 64,
+          "weg": 41
+        },
+        "/.well-known/oauth-protected-resource": {
+          "n": 6405,
+          "bleibt": 331,
+          "neu": 16,
+          "weg": 77
+        },
+        "/.well-known/oauth-authorization-server": {
+          "n": 6402,
+          "bleibt": 358,
+          "neu": 16,
+          "weg": 77
+        },
+        "/llms.txt": {
+          "n": 6295,
+          "bleibt": 931,
+          "neu": 75,
+          "weg": 10
+        },
+        "/robots.txt": {
+          "n": 7422,
+          "bleibt": 6307,
+          "neu": 31,
+          "weg": 30
+        },
+        "/.well-known/security.txt": {
+          "n": 6509,
+          "bleibt": 557,
+          "neu": 35,
+          "weg": 7
+        }
+      }
+    }
+  },
+  "generators": {
+    "/llms.txt": {
+      "dokumente": 1785,
+      "vorlage": 549,
+      "erzeuger": [
+        {
+          "name": "yoast seo",
+          "n": 126
+        },
+        {
+          "name": "rank math seo",
+          "n": 21
+        },
+        {
+          "name": "all in one seo",
+          "n": 18
+        }
+      ]
+    },
+    "/llms-full.txt": {
+      "dokumente": 527,
+      "vorlage": 373,
+      "erzeuger": []
+    }
+  },
+  "monthly": {
+    "oauthAbgaenge": {
+      "route": "/.well-known/oauth-authorization-server",
+      "fehlen": 88,
+      "gleicheForm": 80,
+      "status404": 57,
+      "html200": 20,
+      "nichtGemessenOderUnerreichbar": 11,
+      "zweiteRoute": {
+        "route": "/.well-known/oauth-protected-resource",
+        "fehlen": 89,
+        "gleicheForm": 80,
+        "status404": 57,
+        "html200": 19
+      }
+    }
+  }
+}

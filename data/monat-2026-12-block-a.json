@@ -1,0 +1,763 @@
+{
+ "run": "monat-2026-12-block-a",
+ "ruleset": "0.5.0",
+ "measurement_window": {
+  "started": "2026-12-01T00:40:26.736Z",
+  "completed": "2026-12-05T14:47:30.106Z",
+  "ticks": 111,
+  "hosts_measured": 16650,
+  "cadence": "hourly ticks, ~2 requests/s in total",
+  "status": "final"
+ },
+ "reachable_hosts": 14228,
+ "registrable_orgs": 14228,
+ "sample_frame": {
+  "tranco_list_id": "645KX",
+  "tranco_date": "2026-08-11",
+  "crux_month": "202607"
+ },
+ "license": "CC-BY-4.0 (see LICENSE-DATA)",
+ "method": "see RULESET.md for the full measurement ruleset, including this ruleset version",
+ "routes": [
+  {
+   "route": "/robots.txt",
+   "tier": 1,
+   "purpose": "Which parts of a site automated clients may enter",
+   "publisher": "IETF",
+   "n": 12612,
+   "count": 10741,
+   "adoption_share": 0.8516,
+   "ci_low": 0.845,
+   "ci_high": 0.858,
+   "states": {
+    "present": 10741,
+    "alias": 0,
+    "soft404": 744,
+    "absent": 1127,
+    "blocked": 1592,
+    "disallowed": 0,
+    "unreachable": 24
+   }
+  },
+  {
+   "route": "/sitemap.xml",
+   "tier": 1,
+   "purpose": "An index of every address a website offers",
+   "publisher": "sitemaps.org",
+   "n": 11324,
+   "count": 6166,
+   "adoption_share": 0.5445,
+   "ci_low": 0.535,
+   "ci_high": 0.554,
+   "states": {
+    "present": 6166,
+    "alias": 1,
+    "soft404": 1162,
+    "absent": 3995,
+    "blocked": 2343,
+    "disallowed": 422,
+    "unreachable": 51
+   }
+  },
+  {
+   "route": "/llms.txt",
+   "tier": 3,
+   "purpose": "A table of contents for language models",
+   "publisher": "Answer.AI",
+   "n": 11256,
+   "count": 1785,
+   "adoption_share": 0.1586,
+   "ci_low": 0.152,
+   "ci_high": 0.165,
+   "states": {
+    "present": 1785,
+    "alias": 0,
+    "soft404": 1522,
+    "absent": 7949,
+    "blocked": 2397,
+    "disallowed": 428,
+    "unreachable": 58
+   }
+  },
+  {
+   "route": "/.well-known/security.txt",
+   "tier": 1,
+   "purpose": "Where to report a security vulnerability",
+   "publisher": "IETF",
+   "n": 11160,
+   "count": 1047,
+   "adoption_share": 0.0938,
+   "ci_low": 0.089,
+   "ci_high": 0.099,
+   "states": {
+    "present": 1047,
+    "alias": 0,
+    "soft404": 1401,
+    "absent": 8712,
+    "blocked": 2450,
+    "disallowed": 483,
+    "unreachable": 46
+   }
+  },
+  {
+   "route": "/.well-known/oauth-authorization-server",
+   "tier": 1,
+   "purpose": "How the service that grants access rights works",
+   "publisher": "IETF",
+   "n": 10963,
+   "count": 651,
+   "adoption_share": 0.0594,
+   "ci_low": 0.055,
+   "ci_high": 0.064,
+   "states": {
+    "present": 651,
+    "alias": 0,
+    "soft404": 1592,
+    "absent": 8720,
+    "blocked": 2640,
+    "disallowed": 477,
+    "unreachable": 59
+   }
+  },
+  {
+   "route": "/.well-known/oauth-protected-resource",
+   "tier": 1,
+   "purpose": "Where a client obtains authorization for access",
+   "publisher": "IETF",
+   "n": 10988,
+   "count": 596,
+   "adoption_share": 0.0542,
+   "ci_low": 0.05,
+   "ci_high": 0.059,
+   "states": {
+    "present": 596,
+    "alias": 0,
+    "soft404": 1600,
+    "absent": 8792,
+    "blocked": 2620,
+    "disallowed": 477,
+    "unreachable": 54
+   }
+  },
+  {
+   "route": "/llms-full.txt",
+   "tier": 3,
+   "purpose": "A whole website's content in a single file",
+   "publisher": "Answer.AI",
+   "n": 11229,
+   "count": 527,
+   "adoption_share": 0.0469,
+   "ci_low": 0.043,
+   "ci_high": 0.051,
+   "states": {
+    "present": 527,
+    "alias": 18,
+    "soft404": 1602,
+    "absent": 9082,
+    "blocked": 2415,
+    "disallowed": 430,
+    "unreachable": 65
+   }
+  },
+  {
+   "route": "/.well-known/ucp",
+   "tier": 4,
+   "purpose": "Which commerce capabilities a merchant offers agents",
+   "publisher": "Universal Commerce Protocol (UCP Tech Council)",
+   "n": 10385,
+   "count": 430,
+   "adoption_share": 0.0414,
+   "ci_low": 0.038,
+   "ci_high": 0.045,
+   "states": {
+    "present": 430,
+    "alias": 0,
+    "soft404": 1527,
+    "absent": 8428,
+    "blocked": 3222,
+    "disallowed": 475,
+    "unreachable": 57
+   }
+  },
+  {
+   "route": "/.well-known/gpc.json",
+   "tier": 1,
+   "purpose": "Whether the site honors the data-sharing opt-out",
+   "publisher": "W3C Global Privacy Control",
+   "n": 11055,
+   "count": 348,
+   "adoption_share": 0.0315,
+   "ci_low": 0.028,
+   "ci_high": 0.035,
+   "states": {
+    "present": 348,
+    "alias": 0,
+    "soft404": 1464,
+    "absent": 9243,
+    "blocked": 2530,
+    "disallowed": 510,
+    "unreachable": 44
+   }
+  },
+  {
+   "route": "/security.txt",
+   "tier": 1,
+   "purpose": "Where to report a vulnerability, at the site root",
+   "publisher": "IETF",
+   "n": 11432,
+   "count": 146,
+   "adoption_share": 0.0128,
+   "ci_low": 0.011,
+   "ci_high": 0.015,
+   "states": {
+    "present": 146,
+    "alias": 167,
+    "soft404": 1639,
+    "absent": 9480,
+    "blocked": 2217,
+    "disallowed": 435,
+    "unreachable": 55
+   }
+  },
+  {
+   "route": "/.well-known/traffic-advice",
+   "tier": 1,
+   "purpose": "Whether a caching proxy may prefetch pages",
+   "publisher": "Google (Private Prefetch Proxy)",
+   "n": 10959,
+   "count": 117,
+   "adoption_share": 0.0107,
+   "ci_low": 0.009,
+   "ci_high": 0.013,
+   "states": {
+    "present": 117,
+    "alias": 0,
+    "soft404": 1580,
+    "absent": 9262,
+    "blocked": 2651,
+    "disallowed": 475,
+    "unreachable": 54
+   }
+  },
+  {
+   "route": "/rsl.xml",
+   "tier": 3,
+   "purpose": "The license terms under which content may be used",
+   "publisher": "RSL Collective",
+   "n": 10999,
+   "count": 84,
+   "adoption_share": 0.0076,
+   "ci_low": 0.006,
+   "ci_high": 0.009,
+   "states": {
+    "present": 84,
+    "alias": 11,
+    "soft404": 1593,
+    "absent": 9311,
+    "blocked": 2640,
+    "disallowed": 436,
+    "unreachable": 65
+   }
+  },
+  {
+   "route": "/.well-known/tdmrep.json",
+   "tier": 1,
+   "purpose": "Whether text and data may be mined automatically",
+   "publisher": "W3C TDM Reservation Protocol CG",
+   "n": 11063,
+   "count": 61,
+   "adoption_share": 0.0055,
+   "ci_low": 0.004,
+   "ci_high": 0.007,
+   "states": {
+    "present": 61,
+    "alias": 0,
+    "soft404": 1466,
+    "absent": 9536,
+    "blocked": 2517,
+    "disallowed": 508,
+    "unreachable": 51
+   }
+  },
+  {
+   "route": "/.well-known/openid-configuration",
+   "tier": 1,
+   "purpose": "Where and how to sign in at this domain",
+   "publisher": "OpenID Foundation",
+   "n": 10968,
+   "count": 58,
+   "adoption_share": 0.0053,
+   "ci_low": 0.004,
+   "ci_high": 0.007,
+   "states": {
+    "present": 58,
+    "alias": 425,
+    "soft404": 1569,
+    "absent": 8916,
+    "blocked": 2639,
+    "disallowed": 480,
+    "unreachable": 52
+   }
+  },
+  {
+   "route": "/.well-known/api-catalog",
+   "tier": 1,
+   "purpose": "An index of the interfaces a domain offers",
+   "publisher": "IETF",
+   "n": 11030,
+   "count": 49,
+   "adoption_share": 0.0044,
+   "ci_low": 0.003,
+   "ci_high": 0.006,
+   "states": {
+    "present": 49,
+    "alias": 0,
+    "soft404": 1569,
+    "absent": 9412,
+    "blocked": 2579,
+    "disallowed": 480,
+    "unreachable": 50
+   }
+  },
+  {
+   "route": "/.well-known/agent-skills/index.json",
+   "tier": 4,
+   "purpose": "Which agent skills a domain offers, with version and digest",
+   "publisher": "Cloudflare (Agent Skills Discovery RFC)",
+   "n": 10366,
+   "count": 33,
+   "adoption_share": 0.0032,
+   "ci_low": 0.002,
+   "ci_high": 0.004,
+   "states": {
+    "present": 33,
+    "alias": 0,
+    "soft404": 1424,
+    "absent": 8909,
+    "blocked": 3208,
+    "disallowed": 510,
+    "unreachable": 55
+   }
+  },
+  {
+   "route": "/.well-known/mcp/server-card.json",
+   "tier": 4,
+   "purpose": "Self-description of a site's MCP server for clients",
+   "publisher": "no registered publisher — singular variant of MCP SEP-2127, checked by Cloudflare's Agent Readiness Score",
+   "n": 10357,
+   "count": 30,
+   "adoption_share": 0.0029,
+   "ci_low": 0.002,
+   "ci_high": 0.004,
+   "states": {
+    "present": 30,
+    "alias": 5,
+    "soft404": 1420,
+    "absent": 8902,
+    "blocked": 3217,
+    "disallowed": 509,
+    "unreachable": 56
+   }
+  },
+  {
+   "route": "/.well-known/ai-catalog.json",
+   "tier": 2,
+   "purpose": "What content and services a domain offers AI agents",
+   "publisher": "AI Catalog WG (Linux Foundation), Google, Microsoft",
+   "n": 10906,
+   "count": 28,
+   "adoption_share": 0.0026,
+   "ci_low": 0.002,
+   "ci_high": 0.004,
+   "states": {
+    "present": 28,
+    "alias": 0,
+    "soft404": 1461,
+    "absent": 9417,
+    "blocked": 2668,
+    "disallowed": 509,
+    "unreachable": 56
+   }
+  },
+  {
+   "route": "/ai.txt",
+   "tier": 3,
+   "purpose": "Which content is withheld from AI training",
+   "publisher": "Spawning",
+   "n": 11235,
+   "count": 25,
+   "adoption_share": 0.0022,
+   "ci_low": 0.002,
+   "ci_high": 0.003,
+   "states": {
+    "present": 25,
+    "alias": 1,
+    "soft404": 1620,
+    "absent": 9589,
+    "blocked": 2413,
+    "disallowed": 431,
+    "unreachable": 60
+   }
+  },
+  {
+   "route": "/openapi.json",
+   "tier": 2,
+   "purpose": "A description of an interface for other programs",
+   "publisher": "OpenAPI Initiative",
+   "n": 11036,
+   "count": 16,
+   "adoption_share": 0.0014,
+   "ci_low": 0.001,
+   "ci_high": 0.002,
+   "states": {
+    "present": 16,
+    "alias": 0,
+    "soft404": 1611,
+    "absent": 9409,
+    "blocked": 2560,
+    "disallowed": 464,
+    "unreachable": 79
+   }
+  },
+  {
+   "route": "/.well-known/ai-plugin.json",
+   "tier": 4,
+   "purpose": "Instructions for a chatbot to operate a service",
+   "publisher": "OpenAI",
+   "n": 10636,
+   "count": 12,
+   "adoption_share": 0.0011,
+   "ci_low": 0.001,
+   "ci_high": 0.002,
+   "states": {
+    "present": 12,
+    "alias": 0,
+    "soft404": 1447,
+    "absent": 9177,
+    "blocked": 2935,
+    "disallowed": 511,
+    "unreachable": 57
+   }
+  },
+  {
+   "route": "/.well-known/mcp.json",
+   "tier": 2,
+   "purpose": "Which tool servers a domain provides for AI",
+   "publisher": "Model Context Protocol",
+   "n": 10878,
+   "count": 12,
+   "adoption_share": 0.0011,
+   "ci_low": 0.001,
+   "ci_high": 0.002,
+   "states": {
+    "present": 12,
+    "alias": 0,
+    "soft404": 1465,
+    "absent": 9401,
+    "blocked": 2695,
+    "disallowed": 509,
+    "unreachable": 57
+   }
+  },
+  {
+   "route": "/.well-known/agent-card.json",
+   "tier": 2,
+   "purpose": "What a software agent can do and how to address it",
+   "publisher": "A2A Project (Linux Foundation)",
+   "n": 10907,
+   "count": 11,
+   "adoption_share": 0.001,
+   "ci_low": 0.001,
+   "ci_high": 0.002,
+   "states": {
+    "present": 11,
+    "alias": 0,
+    "soft404": 1461,
+    "absent": 9435,
+    "blocked": 2671,
+    "disallowed": 509,
+    "unreachable": 52
+   }
+  },
+  {
+   "route": "/.well-known/ai.txt",
+   "tier": 3,
+   "purpose": "The same AI usage rules in the well-known folder",
+   "publisher": "Spawning",
+   "n": 10712,
+   "count": 7,
+   "adoption_share": 0.0007,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 7,
+    "alias": 0,
+    "soft404": 1422,
+    "absent": 9283,
+    "blocked": 2886,
+    "disallowed": 483,
+    "unreachable": 58
+   }
+  },
+  {
+   "route": "/.well-known/did.json",
+   "tier": 2,
+   "purpose": "A domain's provable identity without a central party",
+   "publisher": "W3C",
+   "n": 10858,
+   "count": 5,
+   "adoption_share": 0.0005,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 5,
+    "alias": 0,
+    "soft404": 1460,
+    "absent": 9393,
+    "blocked": 2712,
+    "disallowed": 509,
+    "unreachable": 60
+   }
+  },
+  {
+   "route": "/.well-known/dnt-policy.txt",
+   "tier": 1,
+   "purpose": "A pledge not to track visitors across sites",
+   "publisher": "EFF",
+   "n": 11007,
+   "count": 5,
+   "adoption_share": 0.0005,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 5,
+    "alias": 0,
+    "soft404": 1458,
+    "absent": 9544,
+    "blocked": 2592,
+    "disallowed": 483,
+    "unreachable": 57
+   }
+  },
+  {
+   "route": "/.well-known/host-meta",
+   "tier": 1,
+   "purpose": "Pointers to a domain's other points of information",
+   "publisher": "IETF",
+   "n": 11000,
+   "count": 5,
+   "adoption_share": 0.0005,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 5,
+    "alias": 1,
+    "soft404": 1552,
+    "absent": 9442,
+    "blocked": 2611,
+    "disallowed": 475,
+    "unreachable": 53
+   }
+  },
+  {
+   "route": "/.well-known/llms.txt",
+   "tier": 4,
+   "purpose": "A table of contents for language models, in well-known",
+   "publisher": "Answer.AI",
+   "n": 10633,
+   "count": 3,
+   "adoption_share": 0.0003,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 3,
+    "alias": 21,
+    "soft404": 1426,
+    "absent": 9183,
+    "blocked": 2963,
+    "disallowed": 483,
+    "unreachable": 60
+   }
+  },
+  {
+   "route": "/.well-known/mcp-server",
+   "tier": 2,
+   "purpose": "Where to reach a domain's tool server",
+   "publisher": "IETF (individual draft)",
+   "n": 10902,
+   "count": 3,
+   "adoption_share": 0.0003,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 3,
+    "alias": 0,
+    "soft404": 1533,
+    "absent": 9366,
+    "blocked": 2704,
+    "disallowed": 475,
+    "unreachable": 58
+   }
+  },
+  {
+   "route": "/.well-known/webfinger",
+   "tier": 1,
+   "purpose": "Who is behind an address at this domain",
+   "publisher": "IETF",
+   "n": 10778,
+   "count": 3,
+   "adoption_share": 0.0003,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 3,
+    "alias": 0,
+    "soft404": 1537,
+    "absent": 9238,
+    "blocked": 2831,
+    "disallowed": 475,
+    "unreachable": 55
+   }
+  },
+  {
+   "route": "/.well-known/agent.json",
+   "tier": 2,
+   "purpose": "An agent's capabilities, under the older file name",
+   "publisher": "A2A Project (Linux Foundation)",
+   "n": 10888,
+   "count": 2,
+   "adoption_share": 0.0002,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 2,
+    "alias": 3,
+    "soft404": 1455,
+    "absent": 9428,
+    "blocked": 2684,
+    "disallowed": 509,
+    "unreachable": 58
+   }
+  },
+  {
+   "route": "/.well-known/openapi.json",
+   "tier": 2,
+   "purpose": "An interface description in the well-known folder",
+   "publisher": "OpenAPI Initiative",
+   "n": 10845,
+   "count": 2,
+   "adoption_share": 0.0002,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 2,
+    "alias": 0,
+    "soft404": 1462,
+    "absent": 9381,
+    "blocked": 2714,
+    "disallowed": 510,
+    "unreachable": 70
+   }
+  },
+  {
+   "route": "/mcp.json",
+   "tier": 4,
+   "purpose": "A machine-readable list of a site's MCP endpoints, at the root",
+   "publisher": "Anthropic et al. (MCP) — root-path variant not specified",
+   "n": 10956,
+   "count": 2,
+   "adoption_share": 0.0002,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 2,
+    "alias": 1,
+    "soft404": 1672,
+    "absent": 9281,
+    "blocked": 2657,
+    "disallowed": 463,
+    "unreachable": 63
+   }
+  },
+  {
+   "route": "/.well-known/openid-federation",
+   "tier": 1,
+   "purpose": "Which federation a party provably belongs to",
+   "publisher": "OpenID Foundation",
+   "n": 10975,
+   "count": 1,
+   "adoption_share": 0.0001,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 1,
+    "alias": 0,
+    "soft404": 1554,
+    "absent": 9420,
+    "blocked": 2634,
+    "disallowed": 475,
+    "unreachable": 55
+   }
+  },
+  {
+   "route": "/swagger.json",
+   "tier": 3,
+   "purpose": "An interface description under the older file name",
+   "publisher": "SmartBear (Swagger)",
+   "n": 10905,
+   "count": 1,
+   "adoption_share": 0.0001,
+   "ci_low": 0,
+   "ci_high": 0.001,
+   "states": {
+    "present": 1,
+    "alias": 0,
+    "soft404": 1577,
+    "absent": 9327,
+    "blocked": 2697,
+    "disallowed": 462,
+    "unreachable": 75
+   }
+  },
+  {
+   "route": "/.well-known/x402.json",
+   "tier": 2,
+   "purpose": "The price and payment route for machine requests",
+   "publisher": "Coinbase, Cloudflare",
+   "n": 10874,
+   "count": 0,
+   "adoption_share": 0,
+   "ci_low": 0,
+   "ci_high": 0,
+   "states": {
+    "present": 0,
+    "alias": 0,
+    "soft404": 1464,
+    "absent": 9410,
+    "blocked": 2701,
+    "disallowed": 509,
+    "unreachable": 55
+   }
+  },
+  {
+   "route": "/ai-plugin.json",
+   "tier": 4,
+   "purpose": "The same chatbot instructions, at the site root",
+   "publisher": "OpenAI",
+   "n": 10975,
+   "count": 0,
+   "adoption_share": 0,
+   "ci_low": 0,
+   "ci_high": 0,
+   "states": {
+    "present": 0,
+    "alias": 0,
+    "soft404": 1669,
+    "absent": 9306,
+    "blocked": 2638,
+    "disallowed": 463,
+    "unreachable": 63
+   }
+  }
+ ]
+}

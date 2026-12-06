@@ -1,0 +1,38 @@
+route,tier,purpose,publisher,n,count,adoption_share,ci_low,ci_high,state_present,state_alias,state_soft404,state_absent,state_blocked,state_disallowed,state_unreachable
+/robots.txt,1,Which parts of a site automated clients may enter,IETF,740,641,0.8662,0.84,0.889,641,0,40,59,100,0,1
+/sitemap.xml,1,An index of every address a website offers,sitemaps.org,663,367,0.5535,0.516,0.591,367,0,64,232,141,24,2
+/llms.txt,3,A table of contents for language models,Answer.AI,664,113,0.1702,0.144,0.201,113,0,88,463,140,23,3
+/.well-known/security.txt,1,Where to report a security vulnerability,IETF,665,54,0.0812,0.063,0.104,54,0,76,535,132,31,2
+/.well-known/oauth-authorization-server,1,How the service that grants access rights works,IETF,650,39,0.06,0.044,0.081,39,0,87,524,146,31,3
+/.well-known/oauth-protected-resource,1,Where a client obtains authorization for access,IETF,652,37,0.0567,0.041,0.077,37,0,88,527,144,31,3
+/llms-full.txt,3,A whole website's content in a single file,Answer.AI,663,32,0.0483,0.034,0.067,32,0,90,541,140,24,3
+/.well-known/ucp,4,Which commerce capabilities a merchant offers agents,Universal Commerce Protocol (UCP Tech Council),624,24,0.0385,0.026,0.057,24,0,85,515,172,31,3
+/.well-known/gpc.json,1,Whether the site honors the data-sharing opt-out,W3C Global Privacy Control,657,18,0.0274,0.017,0.043,18,0,83,556,141,30,2
+/.well-known/traffic-advice,1,Whether a caching proxy may prefetch pages,Google (Private Prefetch Proxy),651,9,0.0138,0.007,0.026,9,0,86,556,145,31,3
+/security.txt,1,"Where to report a vulnerability, at the site root",IETF,675,6,0.0089,0.004,0.019,6,10,93,566,129,24,2
+/rsl.xml,3,The license terms under which content may be used,RSL Collective,651,5,0.0077,0.003,0.018,5,0,90,556,152,24,3
+/.well-known/api-catalog,1,An index of the interfaces a domain offers,IETF,654,3,0.0046,0.002,0.013,3,0,87,564,142,31,3
+/.well-known/openid-configuration,1,Where and how to sign in at this domain,OpenID Foundation,653,3,0.0046,0.002,0.013,3,23,86,541,144,31,2
+/ai.txt,3,Which content is withheld from AI training,Spawning,662,3,0.0045,0.002,0.013,3,0,91,568,141,24,3
+/.well-known/mcp/server-card.json,4,Self-description of a site's MCP server for clients,"no registered publisher — singular variant of MCP SEP-2127, checked by Cloudflare's Agent Readiness Score",624,2,0.0032,0.001,0.012,2,0,82,540,174,30,2
+/.well-known/mcp.json,2,Which tool servers a domain provides for AI,Model Context Protocol,652,2,0.0031,0.001,0.011,2,0,83,567,145,30,3
+/.well-known/tdmrep.json,1,Whether text and data may be mined automatically,W3C TDM Reservation Protocol CG,660,2,0.003,0.001,0.011,2,0,83,575,137,30,3
+/.well-known/agent-skills/index.json,4,"Which agent skills a domain offers, with version and digest",Cloudflare (Agent Skills Discovery RFC),625,1,0.0016,0,0.009,1,0,82,542,173,30,2
+/.well-known/agent.json,2,"An agent's capabilities, under the older file name",A2A Project (Linux Foundation),652,1,0.0015,0,0.009,1,0,83,568,145,30,3
+/.well-known/agent-card.json,2,What a software agent can do and how to address it,A2A Project (Linux Foundation),652,0,0,0,0.006,0,0,83,569,145,30,3
+/.well-known/ai-catalog.json,2,What content and services a domain offers AI agents,"AI Catalog WG (Linux Foundation), Google, Microsoft",651,0,0,0,0.006,0,0,83,568,146,30,3
+/.well-known/ai-plugin.json,4,Instructions for a chatbot to operate a service,OpenAI,636,0,0,0,0.006,0,0,83,553,161,30,3
+/.well-known/ai.txt,3,The same AI usage rules in the well-known folder,Spawning,640,0,0,0,0.006,0,0,80,560,156,31,3
+/.well-known/did.json,2,A domain's provable identity without a central party,W3C,650,0,0,0,0.006,0,0,83,567,147,30,3
+/.well-known/dnt-policy.txt,1,A pledge not to track visitors across sites,EFF,656,0,0,0,0.006,0,0,81,575,140,31,3
+/.well-known/host-meta,1,Pointers to a domain's other points of information,IETF,652,0,0,0,0.006,0,0,85,567,144,31,3
+/.well-known/llms.txt,4,"A table of contents for language models, in well-known",Answer.AI,637,0,0,0,0.006,0,1,81,555,159,31,3
+/.well-known/mcp-server,2,Where to reach a domain's tool server,IETF (individual draft),651,0,0,0,0.006,0,0,83,568,145,31,3
+/.well-known/openapi.json,2,An interface description in the well-known folder,OpenAPI Initiative,651,0,0,0,0.006,0,0,83,568,146,30,3
+/.well-known/openid-federation,1,Which federation a party provably belongs to,OpenID Foundation,654,0,0,0,0.006,0,0,84,570,142,31,3
+/.well-known/webfinger,1,Who is behind an address at this domain,IETF,641,0,0,0,0.006,0,0,85,556,155,31,3
+/.well-known/x402.json,2,The price and payment route for machine requests,"Coinbase, Cloudflare",649,0,0,0,0.006,0,0,83,566,148,30,3
+/ai-plugin.json,4,"The same chatbot instructions, at the site root",OpenAI,649,0,0,0,0.006,0,0,95,554,155,23,3
+/mcp.json,4,"A machine-readable list of a site's MCP endpoints, at the root",Anthropic et al. (MCP) — root-path variant not specified,646,0,0,0,0.006,0,0,96,550,157,23,4
+/openapi.json,2,A description of an interface for other programs,OpenAPI Initiative,653,0,0,0,0.006,0,0,94,559,151,23,3
+/swagger.json,3,An interface description under the older file name,SmartBear (Swagger),643,0,0,0,0.006,0,0,89,554,158,24,5
