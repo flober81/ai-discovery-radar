@@ -13,8 +13,8 @@ language.
 The user agent `ai-discovery-radar/…` belongs to a research project that measures which
 machine-readable discovery files exist on the web and whether AI agents can fetch them at
 all. We request public machine-readable files (`robots.txt`, `llms.txt`,
-`security.txt`, `ai-catalog.json` and the like), your home page once (we keep its links, not
-the page) and three DNS records. Responses go into a private archive; **we publish no page
+`security.txt`, `ai-catalog.json` and the like), your home page once (we keep its links and its
+`agent:` announcements, not the page) and three DNS records. Responses go into a private archive; **we publish no page
 content and no personal data** — only counts and shares per route.
 
 **How we behave:**
@@ -34,7 +34,9 @@ content and no personal data** — only counts and shares per route.
   too — never counted, never published. Beyond those routes we request exactly two
   things, once each:
   - **Your home page** — because a site may announce its agent catalogue there with a
-    `<link rel>` instead of a well-known file. We read the links and discard the page itself.
+    `<link rel>` instead of a well-known file, or announce an endpoint for agents with a
+    `<meta name="agent:…">` line. We keep the link names, the names of these lines and the
+    path of an announced endpoint on your own site, and discard the page itself.
   - **A linked file** — any file your `robots.txt` or one of these routes points to, to
     check that the link leads somewhere.
 
@@ -80,7 +82,7 @@ Der User-Agent `ai-discovery-radar/…` gehört zu einem Forschungsprojekt, das 
 maschinenlesbaren Discovery-Dateien im Web existieren und ob sie für KI-Agenten abrufbar sind.
 Abgerufen werden öffentliche maschinenlesbare Dateien (`robots.txt`, `llms.txt`,
 `security.txt`, `ai-catalog.json` und ähnliche), einmal Ihre Startseite (wir behalten die
-Verweise, nicht die Seite) und drei DNS-Einträge. Die Antworten liegen in einem privaten
+Verweise und ihre `agent:`-Angaben, nicht die Seite) und drei DNS-Einträge. Die Antworten liegen in einem privaten
 Archiv; **veröffentlicht werden keine Seiteninhalte und keine personenbezogenen Daten** —
 nur Anzahlen und Anteile je Route.
 
@@ -100,8 +102,10 @@ nur Anzahlen und Anteile je Route.
   danach — nie gezählt, nie veröffentlicht. Über diese Routen hinaus rufen wir genau zwei
   Dinge ab, je einmal:
   - **Ihre Startseite** — weil eine Seite ihren Agenten-Katalog dort per `<link rel>`
-    bekanntgeben kann statt über eine eigene Datei. Wir lesen die Verweise und verwerfen die
-    Seite selbst.
+    bekanntgeben kann statt über eine eigene Datei, oder per `<meta name="agent:…">` eine
+    Schnittstelle für Agenten ankündigt. Wir behalten die Namen der Verweise, die Namen dieser
+    Zeilen und den Pfad einer angekündigten Schnittstelle auf Ihrer eigenen Seite und
+    verwerfen die Seite selbst.
   - **Eine verlinkte Datei** — jede Datei, auf die Ihre `robots.txt` oder eine dieser Routen
     zeigt, um zu prüfen, ob der Verweis irgendwohin führt.
 
@@ -147,7 +151,7 @@ Lo user agent `ai-discovery-radar/…` appartiene a un progetto di ricerca che m
 file di discovery leggibili dalle macchine esistono sul web e se gli agenti AI riescano
 davvero a scaricarli. Richiediamo file pubblici leggibili dalle macchine
 (`robots.txt`, `llms.txt`, `security.txt`, `ai-catalog.json` e simili), una volta la vostra
-home page (teniamo i rimandi, non la pagina) e tre record DNS. Le risposte restano in un
+home page (teniamo i rimandi e le sue indicazioni `agent:`, non la pagina) e tre record DNS. Le risposte restano in un
 archivio privato; **non pubblichiamo alcun contenuto delle pagine né alcun dato personale** —
 solo conteggi e quote per route.
 
@@ -168,8 +172,10 @@ solo conteggi e quote per route.
   rilevazioni esplorative (punto seguente) le richiedono — mai conteggiate, mai
   pubblicate. Oltre a queste route richiediamo esattamente due cose, una volta ciascuna:
   - **La vostra home page** — perché un sito può annunciare lì il proprio catalogo per agenti
-    con un `<link rel>` invece che con un file dedicato. Leggiamo i rimandi e scartiamo la
-    pagina stessa.
+    con un `<link rel>` invece che con un file dedicato, oppure annunciare un punto di accesso
+    per agenti con una riga `<meta name="agent:…">`. Teniamo i nomi dei rimandi, i nomi di
+    queste righe e il percorso di un punto di accesso annunciato sul vostro sito, e scartiamo
+    la pagina stessa.
   - **Un file collegato** — qualsiasi file a cui rimanda il vostro `robots.txt` o una di
     queste route, per verificare che il rimando porti da qualche parte.
 
