@@ -270,4 +270,4 @@ Tranco itself aggregates several providers, including the Majestic Million
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Code: MIT — see [LICENSE](LICENSE). Data (the `data/` directory and the result tables in this README): CC BY 4.0 — see [LICENSE-DATA](LICENSE-DATA). Please cite as in [CITATION.cff](CITATION.cff).

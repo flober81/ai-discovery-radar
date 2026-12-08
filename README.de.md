@@ -277,4 +277,4 @@ Tranco selbst bündelt mehrere Quellen, darunter die Majestic Million
 
 ## Lizenz
 
-MIT — siehe [LICENSE](LICENSE).
+Code: MIT — siehe [LICENSE](LICENSE). Daten (der Ordner `data/` und die Ergebnistabellen in dieser README): CC BY 4.0 — siehe [LICENSE-DATA](LICENSE-DATA). Zitieren bitte wie in [CITATION.cff](CITATION.cff).

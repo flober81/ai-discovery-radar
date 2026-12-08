@@ -275,4 +275,4 @@ Tranco stessa aggrega diverse fonti, tra cui la Majestic Million
 
 ## Licenza
 
-MIT — vedi [LICENSE](LICENSE).
+Codice: MIT — vedi [LICENSE](LICENSE). Dati (la cartella `data/` e le tabelle dei risultati in questo README): CC BY 4.0 — vedi [LICENSE-DATA](LICENSE-DATA). Per citare, vedi [CITATION.cff](CITATION.cff).
